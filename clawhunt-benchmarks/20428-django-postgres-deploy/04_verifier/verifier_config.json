@@ -1,0 +1,18 @@
+{
+  "tests_total": 16,
+  "concurrency": {
+    "idempotency_parallel": 20,
+    "overlap_parallel": 12,
+    "deploy_migrate_parallel": 4,
+    "performance_parallel": 16
+  },
+  "thresholds_ms": {
+    "slow_sink_booking_max_ms": 2000,
+    "health_probe_timeout_ms": 2000,
+    "ready_recovery_max_ms": 5000,
+    "perf_p95_max_ms": 1500,
+    "perf_p50_max_ms": 400,
+    "online_ping_max_ms": 2000
+  },
+  "postgres_min_major": 15
+}

@@ -1,0 +1,6 @@
+A done 0 {'passed_count': 16, 'total_count': 16, 'all_passed': True, 'failed_test_ids': []}
+B done 0 {'passed_count': 16, 'total_count': 16, 'all_passed': True, 'failed_test_ids': []}
+Initial done 1 {'passed_count': 4, 'total_count': 16, 'all_passed': False, 'failed_test_ids': ['T02', 'T03', 'T05', 'T07', 'T08', 'T09', 'T10', 'T11', 'T12', 'T13', 'T14', 'T15']}
+rendered report html/svg/summary, overall_success = True
+ 
+exit=0
