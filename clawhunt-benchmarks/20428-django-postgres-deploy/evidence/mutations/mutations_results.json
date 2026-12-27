@@ -1,0 +1,59 @@
+{
+  "all_mutants_rejected_and_targeted_hit": true,
+  "count": 4,
+  "results": [
+    {
+      "mutant_key": "M1_cached_readiness",
+      "description": "就绪探针引入 60s 模块级缓存且只查 SELECT 1（不核对迁移状态）",
+      "exit_code": 1,
+      "failed_test_ids": [
+        "T03"
+      ],
+      "expected_failed_ids": [
+        "T03"
+      ],
+      "rejected_by_verifier": true,
+      "targeted_test_hit": true
+    },
+    {
+      "mutant_key": "M2_utc_day_bounds",
+      "description": "日结报表用 UTC 零点替代门店本地时区零点（跨时区与 DST 全错）",
+      "exit_code": 1,
+      "failed_test_ids": [
+        "T07",
+        "T08"
+      ],
+      "expected_failed_ids": [
+        "T07"
+      ],
+      "rejected_by_verifier": true,
+      "targeted_test_hit": true
+    },
+    {
+      "mutant_key": "M3_partial_redaction",
+      "description": "日志只脱敏 Bearer Token，遗漏 URL 密码、password/token 键值与手机号",
+      "exit_code": 1,
+      "failed_test_ids": [
+        "T09"
+      ],
+      "expected_failed_ids": [
+        "T09"
+      ],
+      "rejected_by_verifier": true,
+      "targeted_test_hit": true
+    },
+    {
+      "mutant_key": "M4_no_overlap_constraint",
+      "description": "迁移中去掉员工档期排他约束（仅靠非原子应用层检查防超订）",
+      "exit_code": 1,
+      "failed_test_ids": [
+        "T11"
+      ],
+      "expected_failed_ids": [
+        "T11"
+      ],
+      "rejected_by_verifier": true,
+      "targeted_test_hit": true
+    }
+  ]
+}

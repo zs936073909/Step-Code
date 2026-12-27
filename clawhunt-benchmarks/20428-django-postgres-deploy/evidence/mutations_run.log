@@ -1,0 +1,5 @@
+[M1_cached_readiness] exit=1 rejected=True targeted_hit=True failed=['T03']
+[M2_utc_day_bounds] exit=1 rejected=True targeted_hit=True failed=['T07', 'T08']
+[M3_partial_redaction] exit=1 rejected=True targeted_hit=True failed=['T09']
+[M4_no_overlap_constraint] exit=1 rejected=True targeted_hit=True failed=['T11']
+
