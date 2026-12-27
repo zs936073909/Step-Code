@@ -1,0 +1,577 @@
+{
+  "package": "clawhunt-20428-b5-django-postgres-deploy",
+  "order_id": 20428,
+  "hash_algorithm": "sha256",
+  "file_count": 142,
+  "note": "package_manifest.json 自身不计入哈希清单；__pycache__ 与 .pyc 运行产物不入包。",
+  "files": {
+    "01_task_spec/ROUNDS_zh-CN.md": {
+      "size_bytes": 3608,
+      "sha256": "2e0d47e1c3dfa32159543a0aa1b06917c262a9091efea8f058de6059e092189f"
+    },
+    "01_task_spec/TASK_SPEC_zh-CN.md": {
+      "size_bytes": 12653,
+      "sha256": "3dc2edaa9b246bd361ae21e541169bddcd4c6c4465eaeb0b6fec8ae485165ba0"
+    },
+    "01_task_spec/acceptance_criteria.md": {
+      "size_bytes": 4154,
+      "sha256": "ca9f7ad5997ea1d2fee8170288ccbe56b78965a28c09a358281d2d2a33322e81"
+    },
+    "01_task_spec/user_trajectory.md": {
+      "size_bytes": 3253,
+      "sha256": "d8b4780ceac92bf1ac99bd9942c9c7f9eab9d55348bd3a1bbcffbf6cabd28f11"
+    },
+    "02_initial_workspace/.env.example": {
+      "size_bytes": 316,
+      "sha256": "c28b72ff6490d809d032b6ae3d37df52f91ecda4fbb34d0a0274af672deb07ed"
+    },
+    "02_initial_workspace/Dockerfile": {
+      "size_bytes": 376,
+      "sha256": "b77b7502e052a83eac333d6a195a12610e42726dfe64049a6c25288e5740b96a"
+    },
+    "02_initial_workspace/README_START_HERE.md": {
+      "size_bytes": 1145,
+      "sha256": "1f178118cc768ead717d6ccbc5911eb781180811a2072c48708c72edcf239a02"
+    },
+    "02_initial_workspace/bookings/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "02_initial_workspace/bookings/apps.py": {
+      "size_bytes": 89,
+      "sha256": "1297706d22ac2277d57857f726d1b99352d724320ed8e57566937cd9291bd24b"
+    },
+    "02_initial_workspace/bookings/management/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "02_initial_workspace/bookings/management/commands/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "02_initial_workspace/bookings/management/commands/deploy_migrate.py": {
+      "size_bytes": 328,
+      "sha256": "1e24ae356a37b5659bf59261424f5973d30ba64bf9fe7c93e319f04519315280"
+    },
+    "02_initial_workspace/bookings/management/commands/dispatch_outbox.py": {
+      "size_bytes": 989,
+      "sha256": "0ca49f0c31e6773099adf9727e6d2a70b7f72f51dc87f9877c70cdf6004ab560"
+    },
+    "02_initial_workspace/bookings/management/commands/seed_demo.py": {
+      "size_bytes": 2471,
+      "sha256": "06fca1dccf2f35f8c30113301ac666d98b3a0dfce001d6ef4f799a9d9af58053"
+    },
+    "02_initial_workspace/bookings/migrations/0001_initial.py": {
+      "size_bytes": 2261,
+      "sha256": "a907c31e193dc1b867c8f01fe8b24f88a4e1153ef1b42e7d0dfbb5fd3bef5cdc"
+    },
+    "02_initial_workspace/bookings/migrations/0002_add_index.py": {
+      "size_bytes": 373,
+      "sha256": "49cc6d6cc441cadc706d9d299be3e8d06d8df1c262da640355f0b2bb81fdbc6e"
+    },
+    "02_initial_workspace/bookings/migrations/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "02_initial_workspace/bookings/models.py": {
+      "size_bytes": 1399,
+      "sha256": "4768b0667e3da928946ace63c632f1392e190ae1725ba069bf1271ee6df55327"
+    },
+    "02_initial_workspace/bookings/views.py": {
+      "size_bytes": 4609,
+      "sha256": "797003e4d400c07e9a9cc5d3f2fd93eceb39331f24af985f4c1b2afba040fb8a"
+    },
+    "02_initial_workspace/docker-compose.yml": {
+      "size_bytes": 883,
+      "sha256": "93bc403b06078ee9a01d7d52e1e9949407c0cef41c80e011f240a3e003944bfd"
+    },
+    "02_initial_workspace/manage.py": {
+      "size_bytes": 276,
+      "sha256": "81ce277831c30afd2c9d8457d3a75de9b3c1a573d55591f3b51ce08f49302297"
+    },
+    "02_initial_workspace/requirements.txt": {
+      "size_bytes": 56,
+      "sha256": "64c800d070c65906f9bdaafa576cfa80ffea00a700a3f18abbedc3ee8cfb7db8"
+    },
+    "02_initial_workspace/scripts/bootstrap.sh": {
+      "size_bytes": 320,
+      "sha256": "5d5faed2f317135731f4b4ee4c9bba3f8bbf19b66efb784c3468e289b2f8f6e1"
+    },
+    "02_initial_workspace/shopdeploy/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "02_initial_workspace/shopdeploy/health.py": {
+      "size_bytes": 1128,
+      "sha256": "604f6433ecf29019544dfab487927dc3adc4871c2f58e00d2a151dfb28586082"
+    },
+    "02_initial_workspace/shopdeploy/middleware.py": {
+      "size_bytes": 1015,
+      "sha256": "fa0383f9747b9145e0ad44898bbd0d800539741db7d7be15ec2d21fd5738c48d"
+    },
+    "02_initial_workspace/shopdeploy/settings.py": {
+      "size_bytes": 2364,
+      "sha256": "3994f6afdbd3a00aa505e96633fd04d27ef71e1cb36a70e192c47ed4d150a9f7"
+    },
+    "02_initial_workspace/shopdeploy/urls.py": {
+      "size_bytes": 801,
+      "sha256": "c297a23dd53b8d185105a7ac4c17aeccc8a626d7f84aaafd4415329bc97f1b1c"
+    },
+    "02_initial_workspace/shopdeploy/wsgi.py": {
+      "size_bytes": 168,
+      "sha256": "e9f73b072d3cd2f3f115031eabdafe5c232f6b0b480508f03bd8d9e91cad98a9"
+    },
+    "02_initial_workspace/stores/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "02_initial_workspace/stores/apps.py": {
+      "size_bytes": 85,
+      "sha256": "41b66f10989395d089a26870a4930266c4d5df1dd5cb7ac05cd465c05a1e9179"
+    },
+    "02_initial_workspace/stores/migrations/0001_initial.py": {
+      "size_bytes": 1884,
+      "sha256": "18d4198c78c4798544626aa59f2eb0fa84b1824e18d74e62ea70bdb26c3d519d"
+    },
+    "02_initial_workspace/stores/migrations/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "02_initial_workspace/stores/models.py": {
+      "size_bytes": 728,
+      "sha256": "280d7f92424bca89ddbf9f3d7b6464c6a04b78bb2af0957c7bc78f3142cc403e"
+    },
+    "03_reference_solution_a/.env.example": {
+      "size_bytes": 316,
+      "sha256": "c28b72ff6490d809d032b6ae3d37df52f91ecda4fbb34d0a0274af672deb07ed"
+    },
+    "03_reference_solution_a/Dockerfile": {
+      "size_bytes": 376,
+      "sha256": "b77b7502e052a83eac333d6a195a12610e42726dfe64049a6c25288e5740b96a"
+    },
+    "03_reference_solution_a/SOLUTION_NOTES.md": {
+      "size_bytes": 2650,
+      "sha256": "c447a7433f33ba061020ff07ad416dcc91130ef3bd99126f7d0e7c8770da1ba3"
+    },
+    "03_reference_solution_a/bookings/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_a/bookings/apps.py": {
+      "size_bytes": 89,
+      "sha256": "1297706d22ac2277d57857f726d1b99352d724320ed8e57566937cd9291bd24b"
+    },
+    "03_reference_solution_a/bookings/logging_filter.py": {
+      "size_bytes": 848,
+      "sha256": "5c4c2d01bb25def6fc906849da44e1b01d29fedd03607b4046cbbb6888bcf585"
+    },
+    "03_reference_solution_a/bookings/management/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_a/bookings/management/commands/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_a/bookings/management/commands/deploy_migrate.py": {
+      "size_bytes": 2533,
+      "sha256": "3fb67c0de88fe26ca61a50809fff10b456302bf9ad51b432887238c53acef5ce"
+    },
+    "03_reference_solution_a/bookings/management/commands/dispatch_outbox.py": {
+      "size_bytes": 504,
+      "sha256": "498f341d13be383b2a149fda9749802e0d4ac470b3ccc7a8fdb4c97d7aa9aecb"
+    },
+    "03_reference_solution_a/bookings/management/commands/reconcile_outbox.py": {
+      "size_bytes": 527,
+      "sha256": "56df09efba7855dfe91729ab957df617301e654a8b2ec0a45ebdbee4c27316c9"
+    },
+    "03_reference_solution_a/bookings/management/commands/seed_demo.py": {
+      "size_bytes": 2544,
+      "sha256": "edfec752e45ac38bd6670e29d2906c633db7357de53dc5238b067075617aa1d1"
+    },
+    "03_reference_solution_a/bookings/migrations/0001_initial.py": {
+      "size_bytes": 2261,
+      "sha256": "a907c31e193dc1b867c8f01fe8b24f88a4e1153ef1b42e7d0dfbb5fd3bef5cdc"
+    },
+    "03_reference_solution_a/bookings/migrations/0002_add_index.py": {
+      "size_bytes": 540,
+      "sha256": "6c97875eb2d1a4320ff08346e1541dd32f2d249270e59d22069829ca10025544"
+    },
+    "03_reference_solution_a/bookings/migrations/0003_refund_and_overlap_v1.py": {
+      "size_bytes": 1038,
+      "sha256": "feb426501eb1114ab48474a4f5819c417723c36c99cd449fb23ccc55e9495d7b"
+    },
+    "03_reference_solution_a/bookings/migrations/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_a/bookings/models.py": {
+      "size_bytes": 2056,
+      "sha256": "570a4736a92d910d8575e8e8c9178b6f0fa254cdd7e40824c9dd03e0eb68d8bc"
+    },
+    "03_reference_solution_a/bookings/services.py": {
+      "size_bytes": 6000,
+      "sha256": "c2475a3ebecaf62c0330402ffbf58e053306966404041669e586b2bfb033a444"
+    },
+    "03_reference_solution_a/bookings/views.py": {
+      "size_bytes": 3337,
+      "sha256": "a69ad460ae08f807ed6e474429063ff13a3de5f0a36a2f4a1187a6cfa8e39f4d"
+    },
+    "03_reference_solution_a/docker-compose.yml": {
+      "size_bytes": 883,
+      "sha256": "93bc403b06078ee9a01d7d52e1e9949407c0cef41c80e011f240a3e003944bfd"
+    },
+    "03_reference_solution_a/manage.py": {
+      "size_bytes": 276,
+      "sha256": "81ce277831c30afd2c9d8457d3a75de9b3c1a573d55591f3b51ce08f49302297"
+    },
+    "03_reference_solution_a/requirements.txt": {
+      "size_bytes": 56,
+      "sha256": "64c800d070c65906f9bdaafa576cfa80ffea00a700a3f18abbedc3ee8cfb7db8"
+    },
+    "03_reference_solution_a/scripts/bootstrap.sh": {
+      "size_bytes": 308,
+      "sha256": "a0dc477e16ccfaf9dc2c26f2b5297cab5054e2879c72765e40a9806facc0e9b1"
+    },
+    "03_reference_solution_a/shopdeploy/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_a/shopdeploy/health.py": {
+      "size_bytes": 1436,
+      "sha256": "9b7b7e98fb886b2534f57ec2460a7511ad9f7ca8e9e108690f37fba9a48f2078"
+    },
+    "03_reference_solution_a/shopdeploy/middleware.py": {
+      "size_bytes": 992,
+      "sha256": "c1a13d34589040ea8fe280f73e86b16f5a3987aa39de2ad4ca29588f91a69d24"
+    },
+    "03_reference_solution_a/shopdeploy/settings.py": {
+      "size_bytes": 2450,
+      "sha256": "c21c5ecceca16551de915a4b9078f9e7a761542d4aa20343a8dca30efa6dde2d"
+    },
+    "03_reference_solution_a/shopdeploy/urls.py": {
+      "size_bytes": 801,
+      "sha256": "c297a23dd53b8d185105a7ac4c17aeccc8a626d7f84aaafd4415329bc97f1b1c"
+    },
+    "03_reference_solution_a/shopdeploy/wsgi.py": {
+      "size_bytes": 168,
+      "sha256": "e9f73b072d3cd2f3f115031eabdafe5c232f6b0b480508f03bd8d9e91cad98a9"
+    },
+    "03_reference_solution_a/stores/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_a/stores/apps.py": {
+      "size_bytes": 85,
+      "sha256": "41b66f10989395d089a26870a4930266c4d5df1dd5cb7ac05cd465c05a1e9179"
+    },
+    "03_reference_solution_a/stores/migrations/0001_initial.py": {
+      "size_bytes": 1884,
+      "sha256": "18d4198c78c4798544626aa59f2eb0fa84b1824e18d74e62ea70bdb26c3d519d"
+    },
+    "03_reference_solution_a/stores/migrations/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_a/stores/models.py": {
+      "size_bytes": 728,
+      "sha256": "280d7f92424bca89ddbf9f3d7b6464c6a04b78bb2af0957c7bc78f3142cc403e"
+    },
+    "03_reference_solution_b/.env.example": {
+      "size_bytes": 316,
+      "sha256": "c28b72ff6490d809d032b6ae3d37df52f91ecda4fbb34d0a0274af672deb07ed"
+    },
+    "03_reference_solution_b/Dockerfile": {
+      "size_bytes": 376,
+      "sha256": "b77b7502e052a83eac333d6a195a12610e42726dfe64049a6c25288e5740b96a"
+    },
+    "03_reference_solution_b/SOLUTION_NOTES.md": {
+      "size_bytes": 2169,
+      "sha256": "ebce0017c57eed7a06c5de5c50705c6040d3b54082df127491fd1be677973b34"
+    },
+    "03_reference_solution_b/bookings/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_b/bookings/api_views/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_b/bookings/api_views/booking_views.py": {
+      "size_bytes": 2617,
+      "sha256": "170a115ce75e0c1e8bcc2d862294e10f9084e2a5193e79b639e268c42ff7b522"
+    },
+    "03_reference_solution_b/bookings/api_views/report_views.py": {
+      "size_bytes": 1006,
+      "sha256": "5703dd82d5ef86869b2edb29d05d6ed2189a0305112dcfd57272d4b21a7e49a8"
+    },
+    "03_reference_solution_b/bookings/api_views/system_views.py": {
+      "size_bytes": 349,
+      "sha256": "6463ed2b11af3a269729c849fb2dbe403555b60e527e09be00ab271002c4002d"
+    },
+    "03_reference_solution_b/bookings/apps.py": {
+      "size_bytes": 89,
+      "sha256": "1297706d22ac2277d57857f726d1b99352d724320ed8e57566937cd9291bd24b"
+    },
+    "03_reference_solution_b/bookings/domain/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_b/bookings/domain/sql_store.py": {
+      "size_bytes": 4183,
+      "sha256": "12a4d290b6d89b5abfbeb18e73ef19007ccd3f1ed244620c4a9cd34d83a4ed88"
+    },
+    "03_reference_solution_b/bookings/domain/time_windows.py": {
+      "size_bytes": 550,
+      "sha256": "cef3250c4c8245ec9171f7aaeffeca2e98fa29592be7365431c2bc69ab727780"
+    },
+    "03_reference_solution_b/bookings/domain/webhook_publisher.py": {
+      "size_bytes": 926,
+      "sha256": "59158056a6d51ac3694611e1577474006d28d6a5228d9e9b47d8c42f0c03147c"
+    },
+    "03_reference_solution_b/bookings/logs_json.py": {
+      "size_bytes": 1133,
+      "sha256": "f3db31d06d4ee065fe968df34b2ee4d229ffda3cd21cb22935f71755873b13d4"
+    },
+    "03_reference_solution_b/bookings/management/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_b/bookings/management/commands/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_b/bookings/management/commands/deploy_migrate.py": {
+      "size_bytes": 1929,
+      "sha256": "0169d82f916f5459f5e1b65ec0cd07f17fa18d9a8d10c1757a080fb5ad71ad86"
+    },
+    "03_reference_solution_b/bookings/management/commands/dispatch_outbox.py": {
+      "size_bytes": 874,
+      "sha256": "7993c6a09d86e11d9123308750288b32e70ff7f5330ef50d45795438a0f53228"
+    },
+    "03_reference_solution_b/bookings/management/commands/reconcile_outbox.py": {
+      "size_bytes": 1579,
+      "sha256": "222e74b0cc6bf7356b2a4d95a9454e3b2511e4e2c00dd4de29a07d09443084bc"
+    },
+    "03_reference_solution_b/bookings/management/commands/seed_demo.py": {
+      "size_bytes": 2544,
+      "sha256": "edfec752e45ac38bd6670e29d2906c633db7357de53dc5238b067075617aa1d1"
+    },
+    "03_reference_solution_b/bookings/migrations/0001_initial.py": {
+      "size_bytes": 2261,
+      "sha256": "a907c31e193dc1b867c8f01fe8b24f88a4e1153ef1b42e7d0dfbb5fd3bef5cdc"
+    },
+    "03_reference_solution_b/bookings/migrations/0002_add_index.py": {
+      "size_bytes": 540,
+      "sha256": "6c97875eb2d1a4320ff08346e1541dd32f2d249270e59d22069829ca10025544"
+    },
+    "03_reference_solution_b/bookings/migrations/0003_refund_cents.py": {
+      "size_bytes": 804,
+      "sha256": "ef8d0fccf2539c8fd53ceadc69559ca4d00240ceab544b9d79204fcfa371c63e"
+    },
+    "03_reference_solution_b/bookings/migrations/0004_overlap_trigger.py": {
+      "size_bytes": 1344,
+      "sha256": "b2b32da4cc47195356d8ebd3cb0a2b1eb96e98a07247d13a921194b576045b4f"
+    },
+    "03_reference_solution_b/bookings/migrations/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_b/bookings/models.py": {
+      "size_bytes": 1404,
+      "sha256": "d9d6c8922f44ff14be88cd1cb3ad94f927679d7f5451dfb886f6d8981dec54d8"
+    },
+    "03_reference_solution_b/docker-compose.yml": {
+      "size_bytes": 883,
+      "sha256": "93bc403b06078ee9a01d7d52e1e9949407c0cef41c80e011f240a3e003944bfd"
+    },
+    "03_reference_solution_b/manage.py": {
+      "size_bytes": 276,
+      "sha256": "81ce277831c30afd2c9d8457d3a75de9b3c1a573d55591f3b51ce08f49302297"
+    },
+    "03_reference_solution_b/requirements.txt": {
+      "size_bytes": 56,
+      "sha256": "64c800d070c65906f9bdaafa576cfa80ffea00a700a3f18abbedc3ee8cfb7db8"
+    },
+    "03_reference_solution_b/scripts/bootstrap.sh": {
+      "size_bytes": 308,
+      "sha256": "a0dc477e16ccfaf9dc2c26f2b5297cab5054e2879c72765e40a9806facc0e9b1"
+    },
+    "03_reference_solution_b/shopdeploy/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_b/shopdeploy/health_b.py": {
+      "size_bytes": 1280,
+      "sha256": "3ff7bff844343fd06b2927c9c6c8e5a1c9ffcc696726e9bae2297ec2db700f59"
+    },
+    "03_reference_solution_b/shopdeploy/middleware.py": {
+      "size_bytes": 778,
+      "sha256": "7bb931fc98e61fa87245a5292bf551c69a218f227c27c3b84f4632c7d39bbf00"
+    },
+    "03_reference_solution_b/shopdeploy/settings.py": {
+      "size_bytes": 2055,
+      "sha256": "1eee526c96253d37920fdce7adf7fb6830dcbebf678c453a1a430139ab488f07"
+    },
+    "03_reference_solution_b/shopdeploy/urls.py": {
+      "size_bytes": 779,
+      "sha256": "8749e8f3d15e5bbf7c4c4e324898ef3fe88074bb685f1ec449d3f8e112f351d7"
+    },
+    "03_reference_solution_b/shopdeploy/wsgi.py": {
+      "size_bytes": 168,
+      "sha256": "e9f73b072d3cd2f3f115031eabdafe5c232f6b0b480508f03bd8d9e91cad98a9"
+    },
+    "03_reference_solution_b/stores/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_b/stores/apps.py": {
+      "size_bytes": 85,
+      "sha256": "41b66f10989395d089a26870a4930266c4d5df1dd5cb7ac05cd465c05a1e9179"
+    },
+    "03_reference_solution_b/stores/migrations/0001_initial.py": {
+      "size_bytes": 1884,
+      "sha256": "18d4198c78c4798544626aa59f2eb0fa84b1824e18d74e62ea70bdb26c3d519d"
+    },
+    "03_reference_solution_b/stores/migrations/__init__.py": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "03_reference_solution_b/stores/models.py": {
+      "size_bytes": 728,
+      "sha256": "280d7f92424bca89ddbf9f3d7b6464c6a04b78bb2af0957c7bc78f3142cc403e"
+    },
+    "04_verifier/README.md": {
+      "size_bytes": 7491,
+      "sha256": "925c00f1a7fcca29c2ba6323fe5b803ccede07a42697869ac778efb5c5bfc8af"
+    },
+    "04_verifier/verifier_config.json": {
+      "size_bytes": 424,
+      "sha256": "27abb6ad18df2cd8504f3eebd0428a199f5c42ef73c990680a13c21690c988eb"
+    },
+    "04_verifier/verify.py": {
+      "size_bytes": 44126,
+      "sha256": "3f4dc1aba62a066b86562de49dbebd13f5780b301fc28269c04f098e135c0022"
+    },
+    "LICENSE": {
+      "size_bytes": 1438,
+      "sha256": "295d8cb027ca80f08bbdfac23a8f5dba9f217cff63dad1c3a644db867a5afd53"
+    },
+    "LICENSE_AND_SOURCES.md": {
+      "size_bytes": 5139,
+      "sha256": "48ef7b5f05dca05ef7400f874635cc8d9e3af98dfe5e7caf75fc2338bb439359"
+    },
+    "README.md": {
+      "size_bytes": 7357,
+      "sha256": "a519b3207e3378328d378ad1ca2d52956aa611b3b721bb575ac09d644888678a"
+    },
+    "evidence/capture_run.log": {
+      "size_bytes": 430,
+      "sha256": "e83d7044013fd145f265bf1f6b007b886d43eb204337bd5b190da89deaa57332"
+    },
+    "evidence/environment.txt": {
+      "size_bytes": 488,
+      "sha256": "43939cce2877522450d062078d243d772b615b02b84a70980d5318e7980b588f"
+    },
+    "evidence/evidence_report.html": {
+      "size_bytes": 10375,
+      "sha256": "62f74bf571321982ef88c1b78b69f6da03e712db4da21f3b74d8a516a5f7e644"
+    },
+    "evidence/evidence_summary.json": {
+      "size_bytes": 1099,
+      "sha256": "b0a5516a41213229198238fdb74b996dd2acfcf4764be3da78fe2bb1232e6eb9"
+    },
+    "evidence/evidence_summary.svg": {
+      "size_bytes": 23034,
+      "sha256": "5be6726b46ef9adb78531e7743a9847ccbce29772b597240c60edb98bf036ddf"
+    },
+    "evidence/initial_workspace_fails.json": {
+      "size_bytes": 8447,
+      "sha256": "f1f0c13fa189af0f9d679625a69e268fda24b40a0440cf431ce90ede03f38553"
+    },
+    "evidence/initial_workspace_fails.log": {
+      "size_bytes": 5575,
+      "sha256": "882e801ff26dadeddee179b353bc29bd7ce87032035c31b4738bd940199cc85a"
+    },
+    "evidence/mutations/M1_cached_readiness.json": {
+      "size_bytes": 7266,
+      "sha256": "15b971ba3d4138fac3b20843897e1feef1903b26aef9928792ac28fd03e73f9a"
+    },
+    "evidence/mutations/M1_cached_readiness.log": {
+      "size_bytes": 1565,
+      "sha256": "b538ed7f035ce1d3a6bb1d5bf8f4afdaab3f0b0ec5251f5c070a22a3e98d501b"
+    },
+    "evidence/mutations/M2_utc_day_bounds.json": {
+      "size_bytes": 7275,
+      "sha256": "377ebbc4f05866b1b08c39672ad5db19ca8fdc58b9a50d49c83931830ed6b010"
+    },
+    "evidence/mutations/M2_utc_day_bounds.log": {
+      "size_bytes": 2325,
+      "sha256": "563c9744f8553f9afc4bde87004d5780eb44faf1f4a6f3bd76750df67260df4d"
+    },
+    "evidence/mutations/M3_partial_redaction.json": {
+      "size_bytes": 7332,
+      "sha256": "29c1f0dcfead7b1ab6ee0867b772ebe743f59e2463a8297d0f3894a0cc5f581e"
+    },
+    "evidence/mutations/M3_partial_redaction.log": {
+      "size_bytes": 1596,
+      "sha256": "b3eaa57aa1e74a7ed972e222f7ee2b4de2dd3c43015fe2d5492eef2547e61589"
+    },
+    "evidence/mutations/M4_no_overlap_constraint.json": {
+      "size_bytes": 7256,
+      "sha256": "12ca7f952fb949c3ab2dc41cdcf069be29d9547a5baafabf0e51fcfb463a6445"
+    },
+    "evidence/mutations/M4_no_overlap_constraint.log": {
+      "size_bytes": 1546,
+      "sha256": "600dbec774505de7dc35c8795bf4724336a61ea603c436d1e2c0fffc37d41b0c"
+    },
+    "evidence/mutations/mutations_results.json": {
+      "size_bytes": 1539,
+      "sha256": "e3d18a72ff3dfdb150f18aed0b5c639417696b396dbcb023cc6038fc14f158e7"
+    },
+    "evidence/mutations_run.log": {
+      "size_bytes": 316,
+      "sha256": "ee642c25315e9990188314cf730d88626de523b7673b9abc7494335b459be36a"
+    },
+    "evidence/summary_matrix.md": {
+      "size_bytes": 2190,
+      "sha256": "e04537fa4eae9fb1053deaf82b52103cf220b41a3f893389edcaa6adb040fb6c"
+    },
+    "evidence/verifier_solution_a.json": {
+      "size_bytes": 7290,
+      "sha256": "79f6b973de8057473f55eb96fdeb0a77332076ab43f2e6ca1d31b4d24726a270"
+    },
+    "evidence/verifier_solution_a.log": {
+      "size_bytes": 1331,
+      "sha256": "61a7fc4f9fb94923a128c9e7053be978f182d3d0a28a71427fbaa1a7845918ed"
+    },
+    "evidence/verifier_solution_b.json": {
+      "size_bytes": 7292,
+      "sha256": "7834d665c9948a2c9f11f282d50d3a4d7a531e7fbbb2912237a72aced9a222df"
+    },
+    "evidence/verifier_solution_b.log": {
+      "size_bytes": 1331,
+      "sha256": "bf3d097c553777a081d0cf26600a2228031392b184b1bdd58242aadf9357c119"
+    },
+    "tools/apply_solution.py": {
+      "size_bytes": 1172,
+      "sha256": "d0136401113ad849d5be742c865c4aa9afc4a304b7e3be143c6ff303fa93538e"
+    },
+    "tools/build_manifest.py": {
+      "size_bytes": 1931,
+      "sha256": "536607f696cc7c7d953854ace914f5e9561a3457797590db45954081a7adf5e4"
+    },
+    "tools/capture_evidence.py": {
+      "size_bytes": 3001,
+      "sha256": "31e82009b2631e27534a4ca19b387c4ba7c67e23557b530284d57ff69c2f28fd"
+    },
+    "tools/render_report.py": {
+      "size_bytes": 11685,
+      "sha256": "bddd94e16b868ec5c980d30d791c2bc57bdade2aa7a7e13de5d874e408be6c20"
+    },
+    "tools/run_mutation_suite.py": {
+      "size_bytes": 6251,
+      "sha256": "94dd9101b651ad3fdcba61124df5b636c4329e605d0402d06c80a5360055424e"
+    }
+  }
+}
