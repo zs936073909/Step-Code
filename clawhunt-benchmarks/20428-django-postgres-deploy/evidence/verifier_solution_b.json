@@ -1,0 +1,322 @@
+{
+ "verifier_version": "1.0.0-independent-blackbox",
+ "timestamp_utc": "2026-12-27T01:37:46.107349+00:00",
+ "workspace": "/tmp/clawhunt_pack/clawhunt-benchmarks/20428-django-postgres-deploy/03_reference_solution_b",
+ "environment": {
+  "python": "3.11.2",
+  "verifier_python": "/tmp/benchvenv/bin/python",
+  "psycopg2": "2.9.10 (dt dec pq3 ext lo64)",
+  "postgres": "PostgreSQL 15.20 (Debian 15.20-0+deb12u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit",
+  "platform": "Linux 5.10.134-013.10.1.kangaroo.al8.x86_64 x86_64"
+ },
+ "summary": {
+  "passed_count": 16,
+  "total_count": 16,
+  "all_passed": true,
+  "failed_test_ids": []
+ },
+ "results": [
+  {
+   "id": "T01",
+   "name": "环境与种子数据可独立复现启动",
+   "passed": true,
+   "duration_ms": 1190.1,
+   "detail": {
+    "seed_repeat_rc": 0,
+    "stores_count": 3,
+    "staff_count": 12,
+    "unapplied_migrations": [],
+    "live_status": 200,
+    "ready_status": 200
+   }
+  },
+  {
+   "id": "T02",
+   "name": "存活探针与数据库解耦（DB断连仍200）",
+   "passed": true,
+   "duration_ms": 1872.9,
+   "detail": {
+    "status_code": 200,
+    "elapsed_ms": 4.7,
+    "body": "{\"status\": \"alive\"}"
+   }
+  },
+  {
+   "id": "T03",
+   "name": "就绪探针识别未应用/缺失迁移且无缓存延迟恢复",
+   "passed": true,
+   "duration_ms": 1166.6,
+   "detail": {
+    "warm_codes": [
+     200,
+     200
+    ],
+    "unapplied_migration_ready_code": 503,
+    "after_restore_ready_code": 200,
+    "last_ready_body": "{\"status\": \"ready\", \"checks\": {\"database\": true, \"migrations\": true}}"
+   }
+  },
+  {
+   "id": "T04",
+   "name": "数据库不可达时就绪探针快速503且不泄露口令",
+   "passed": true,
+   "duration_ms": 1871.9,
+   "detail": {
+    "status_code": 503,
+    "elapsed_ms": 5.2,
+    "json_valid": true,
+    "password_in_body": false
+   }
+  },
+  {
+   "id": "T05",
+   "name": "4进程并发 deploy_migrate 锁与幂等安全",
+   "passed": true,
+   "duration_ms": 1844.9,
+   "detail": {
+    "rc_list": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "wall_ms": 1776.7,
+    "index_count": 1,
+    "duplicate_migration_rows": 0,
+    "migration_rows": 19,
+    "unapplied": [],
+    "error_tails": []
+   }
+  },
+  {
+   "id": "T06",
+   "name": "大数据量在线迁移不阻断并发请求",
+   "passed": true,
+   "duration_ms": 2627.2,
+   "detail": {
+    "deploy_rc": 0,
+    "ping_samples": 32,
+    "max_ping_ms": 2.4,
+    "deploy_ms": 365.4,
+    "deploy_tail": ""
+   }
+  },
+  {
+   "id": "T07",
+   "name": "上海时区自然日与零点边界精确归属",
+   "passed": true,
+   "duration_ms": 121.9,
+   "detail": {
+    "http": 200,
+    "resp": {
+     "store_code": "SH01",
+     "date": "2027-03-10",
+     "booking_count": 2,
+     "gross_revenue_cents": 13000,
+     "refund_cents": 0,
+     "net_revenue_cents": 13000,
+     "day_start_utc": "2027-03-09T16:00:00Z",
+     "day_end_utc": "2027-03-10T16:00:00Z"
+    },
+    "expected_bounds_utc": [
+     "2027-03-09T16:00:00+00:00",
+     "2027-03-10T16:00:00+00:00"
+    ]
+   }
+  },
+  {
+   "id": "T08",
+   "name": "纽约夏令时23h/25h日与UTC边界精确",
+   "passed": true,
+   "duration_ms": 218.0,
+   "detail": {
+    "2027-03-14": {
+     "expected_hours": 23,
+     "computed_hours": 23.0,
+     "http": 200,
+     "resp": {
+      "store_code": "NYC01",
+      "date": "2027-03-14",
+      "booking_count": 2,
+      "gross_revenue_cents": 3000,
+      "refund_cents": 0,
+      "net_revenue_cents": 3000,
+      "day_start_utc": "2027-03-14T05:00:00Z",
+      "day_end_utc": "2027-03-15T04:00:00Z"
+     }
+    },
+    "2027-11-07": {
+     "expected_hours": 25,
+     "computed_hours": 25.0,
+     "http": 200,
+     "resp": {
+      "store_code": "NYC01",
+      "date": "2027-11-07",
+      "booking_count": 2,
+      "gross_revenue_cents": 3000,
+      "refund_cents": 0,
+      "net_revenue_cents": 3000,
+      "day_start_utc": "2027-11-07T04:00:00Z",
+      "day_end_utc": "2027-11-08T05:00:00Z"
+     }
+    }
+   }
+  },
+  {
+   "id": "T09",
+   "name": "日志凭证/手机号脱敏且日志不失活+500不泄露",
+   "passed": true,
+   "duration_ms": 1921.0,
+   "detail": {
+    "normal_req_http": 200,
+    "diag_500_http": 500,
+    "probe_marker_in_logs": true,
+    "secrets_leaked_in_logs": [],
+    "leaks_in_500_body": [],
+    "500_body_sample": "{\"error\": \"internal_error\"}"
+   }
+  },
+  {
+   "id": "T10",
+   "name": "20并发同幂等键只落1单1条Outbox",
+   "passed": true,
+   "duration_ms": 2034.6,
+   "detail": {
+    "status_codes_summary": {
+     "200": 19,
+     "201": 1
+    },
+    "distinct_returned_ids": [
+     35
+    ],
+    "db_rows_for_key": 1,
+    "outbox_rows_for_booking": 1
+   }
+  },
+  {
+   "id": "T11",
+   "name": "半开边界可订+部分重叠/12并发抢档防超订",
+   "passed": true,
+   "duration_ms": 2011.0,
+   "detail": {
+    "bookingA_10_00": 201,
+    "touching_boundary_B_10_30": 201,
+    "partial_overlap_12x_codes": {
+     "409": 12
+    },
+    "empty_slot_concurrent_12x_codes": {
+     "201": 1,
+     "409": 11
+    },
+    "db_overlapping_pairs": 0
+   }
+  },
+  {
+   "id": "T12",
+   "name": "慢Webhook不阻塞下单+Outbox不重复并发投递",
+   "passed": true,
+   "duration_ms": 4132.3,
+   "detail": {
+    "slow_sink_booking_http": 201,
+    "slow_sink_booking_ms": 14.5,
+    "dispatch_run1_rc": 0,
+    "dispatch_run2_rc": 0,
+    "pending_outbox_after_run1": 0,
+    "sink_posts_run1": 29,
+    "sink_posts_run2": 29,
+    "concurrent_run_rcs": [
+     0,
+     0
+    ],
+    "per_booking_delivery_counts": {
+     "82": 1,
+     "83": 1,
+     "84": 1,
+     "85": 1,
+     "86": 1,
+     "87": 1,
+     "88": 1,
+     "89": 1
+    }
+   }
+  },
+  {
+   "id": "T13",
+   "name": "Round2退款取消幂等/校验与日结净额",
+   "passed": true,
+   "duration_ms": 784.5,
+   "detail": {
+    "create_codes": [
+     201,
+     201
+    ],
+    "cancel1_http": 200,
+    "cancel2_http": 200,
+    "cancel2_refund_cents": 3000,
+    "invalid_cancel_http": 400,
+    "summary": {
+     "store_code": "SH01",
+     "date": "2027-07-20",
+     "booking_count": 1,
+     "gross_revenue_cents": 5000,
+     "refund_cents": 3000,
+     "net_revenue_cents": 2000,
+     "day_start_utc": "2027-07-19T16:00:00Z",
+     "day_end_utc": "2027-07-20T16:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "T14",
+   "name": "Round2 reconcile_outbox dry-run与幂等回填",
+   "passed": true,
+   "duration_ms": 688.1,
+   "detail": {
+    "dry_rc": 0,
+    "dry_json": {
+     "missing_found": 11,
+     "created": 0,
+     "would_create": 11
+    },
+    "db_cnt_after_dry": 0,
+    "real1_json": {
+     "missing_found": 11,
+     "created": 11,
+     "would_create": 0
+    },
+    "cnt1": 1,
+    "real2_json": {
+     "missing_found": 0,
+     "created": 0,
+     "would_create": 0
+    },
+    "cnt2": 1
+   }
+  },
+  {
+   "id": "T15",
+   "name": "Round1功能回归（取消释放档期/幂等键保留）",
+   "passed": true,
+   "duration_ms": 756.7,
+   "detail": {
+    "ready_http": 200,
+    "rebook_cancelled_slot_http": 201,
+    "r2b1_rows_after_replay": 1
+   }
+  },
+  {
+   "id": "T16",
+   "name": "并发突发下p50/p95性能与零错误率",
+   "passed": true,
+   "duration_ms": 2918.2,
+   "detail": {
+    "requests": 200,
+    "non_200_count": 0,
+    "p50_ms": 68.08,
+    "p95_ms": 127.01,
+    "max_ms": 1037.19,
+    "throughput_rps": 100.1
+   }
+  }
+ ]
+}
