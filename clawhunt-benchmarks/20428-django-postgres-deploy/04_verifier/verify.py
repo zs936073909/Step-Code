@@ -589,8 +589,7 @@ class Verifier:
             env_fast = self.base_env(self.main_db, {"WEBHOOK_SINK_URL": fast.url})
             d1 = self.manage(self.ws, env_fast, ["dispatch_outbox"], timeout=60)
             n1 = len(fast.received)
-            null_left = self.sql(self.main_db, "SELECT count(*) FROM bookings_outboxevent WHERE published_at IS NULL", fetch="one")[
-0]
+            null_left = self.sql(self.main_db, "SELECT count(*) FROM bookings_outboxevent WHERE published_at IS NULL", fetch="one")[0]
             d2 = self.manage(self.ws, env_fast, ["dispatch_outbox"], timeout=60)
             n2 = len(fast.received)
             # C. 两个 dispatch_outbox 并发投递 8 个新事件，每个事件必须恰好送达 1 次
