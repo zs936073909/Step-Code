@@ -1,0 +1,6 @@
+OS: Linux-5.10.134-013.10.1.kangaroo.al8.x86_64-x86_64-with-glibc2.36
+Machine: x86_64
+Python (harness): 3.11.2 (/tmp/benchvenv/bin/python)
+PostgreSQL: PostgreSQL 15.20 (Debian 15.20-0+deb12u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+Verifier PG DSN (without credentials): 127.0.0.1:5432/postgres
+Note: local disposable synthetic test password is 'synthetic_local_pw_001' (non-secret, intentionally leaked by unfixed initial app in T09 evidence).

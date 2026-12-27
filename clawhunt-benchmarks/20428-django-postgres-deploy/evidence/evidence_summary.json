@@ -1,0 +1,56 @@
+{
+  "generated_at_utc": "2026-12-27T01:41:16.117265+00:00",
+  "solution_a": {
+    "passed_count": 16,
+    "total_count": 16,
+    "all_passed": true,
+    "failed_test_ids": []
+  },
+  "solution_b": {
+    "passed_count": 16,
+    "total_count": 16,
+    "all_passed": true,
+    "failed_test_ids": []
+  },
+  "initial_workspace": {
+    "passed_count": 4,
+    "total_count": 16,
+    "all_passed": false,
+    "failed_test_ids": [
+      "T02",
+      "T03",
+      "T05",
+      "T07",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T15"
+    ]
+  },
+  "mutants_rejected_and_targeted_hit_count": 4,
+  "mutants_total": 4,
+  "all_mutants_rejected_targeted": true,
+  "perf_t16": {
+    "solution_a": {
+      "requests": 200,
+      "non_200_count": 0,
+      "p50_ms": 85.3,
+      "p95_ms": 153.07,
+      "max_ms": 1057.2,
+      "throughput_rps": 95.2
+    },
+    "solution_b": {
+      "requests": 200,
+      "non_200_count": 0,
+      "p50_ms": 68.08,
+      "p95_ms": 127.01,
+      "max_ms": 1037.19,
+      "throughput_rps": 100.1
+    }
+  },
+  "overall_success": true
+}
