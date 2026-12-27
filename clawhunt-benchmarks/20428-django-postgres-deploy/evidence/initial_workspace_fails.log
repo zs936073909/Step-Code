@@ -1,0 +1,31 @@
+[PASS] T01 环境与种子数据可独立复现启动 (1180 ms)
+[FAIL] T02 存活探针与数据库解耦（DB断连仍200） (1873 ms)
+       evidence: {"status_code": 503, "elapsed_ms": 6.2, "body": "{\"status\": \"unhealthy\", \"error\": \"connection to server at \\\"127.0.0.1\\\", port 9 failed: Connection refused\\n\\tIs the server running on that host and accepting TCP/IP connections?\\n\"}"}
+[FAIL] T03 就绪探针识别未应用/缺失迁移且无缓存延迟恢复 (6183 ms)
+       evidence: {"warm_codes": [200, 200], "unapplied_migration_ready_code": 200, "after_restore_ready_code": 200, "last_ready_body": "{\"status\": \"ready\", \"checks\": {\"database\": true}}"}
+[PASS] T04 数据库不可达时就绪探针快速503且不泄露口令 (1874 ms)
+[FAIL] T05 4进程并发 deploy_migrate 锁与幂等安全 (889 ms)
+       evidence: {"rc_list": [0, 1, 1, 1], "wall_ms": 839.2, "index_count": 1, "duplicate_migration_rows": 0, "migration_rows": 17, "unapplied": [], "error_tails": [" in __exit__\n    raise dj_exc_value.with_traceback(traceback) from exc_value\n  File \"/tmp/benchvenv/lib/python3.11/site-packages/django/db/backends/utils.py\", line 87, in _execute\n    return self.cursor.execute(sql)\n           ^^^^^^^^^^^^^^^^^^^^^^^^\ndjango.db.utils.ProgrammingError: column \"name\" of relation \"django_content_type\" does not exist\n\n", "enchvenv/lib/python3.11/site-packages/django/db/backends/utils.py\", line 87, in _execute\n    return self.cursor.execute(sql)\n           ^^^^^^^^^^^^^^^^^^^^^^^^\ndjango.db.utils.IntegrityError: duplicate key value violates unique constraint \"pg_type_typname_nsp_index\"\nDETAIL:  Key (typname, typnamespace)=(django_content_type, 2200) already exists.\n\n"]}
+[PASS] T06 大数据量在线迁移不阻断并发请求 (2378 ms)
+[FAIL] T07 上海时区自然日与零点边界精确归属 (141 ms)
+       evidence: {"http": 200, "resp": {"store_code": "SH01", "date": "2027-03-10", "booking_count": 2, "gross_revenue_cents": 85777, "day_start_utc": "2027-03-10T00:00:00+00:00", "day_end_utc": "2027-03-11T00:00:00+00:00"}, "expected_bounds_utc": ["2027-03-09T16:00:00+00:00", "2027-03-10T16:00:00+00:00"]}
+[FAIL] T08 纽约夏令时23h/25h日与UTC边界精确 (248 ms)
+       evidence: {"2027-03-14": {"expected_hours": 23, "computed_hours": 23.0, "http": 200, "resp": {"store_code": "NYC01", "date": "2027-03-14", "booking_count": 2, "gross_revenue_cents": 3000, "day_start_utc": "2027-03-14T00:00:00+00:00", "day_end_utc": "2027-03-15T00:00:00+00:00"}}, "2027-11-07": {"expected_hours": 25, "computed_hours": 25.0, "http": 200, "resp": {"store_code": "NYC01", "date": "2027-11-07", "booking_count": 2, "gross_revenue_cents": 3000, "day_start_utc": "2027-11-07T00:00:00+00:00", "day_end_utc": "2027-11-08T00:00:00+00:00"}}}
+[FAIL] T09 日志凭证/手机号脱敏且日志不失活+500不泄露 (1922 ms)
+       evidence: {"normal_req_http": 200, "diag_500_http": 500, "probe_marker_in_logs": true, "secrets_leaked_in_logs": ["TOPSECRET999", "sk-live-SUPERSECRET123", "DbPassw0rd99", "13800138000", "diag-secret-XYZ777", "synthetic_local_pw_001"], "leaks_in_500_body": ["TOPSECRET999", "synthetic_local_pw_001", "Traceback", "RuntimeError"], "500_body_sample": "Internal Error: RuntimeError: downstream connect failed dsn=postgresql://bench_admin:synthetic_local_pw_001@127.0.0.1:5432/db query=/api/_diag/error?token=TOPSECRET999\nTraceback (most recent call last):\n  File \"/tmp/benchvenv/lib/python3.11/site-packages/django/core/handlers/base.py\", line 197, in _"}
+[FAIL] T10 20并发同幂等键只落1单1条Outbox (1997 ms)
+       evidence: {"status_codes_summary": {"201": 1, "409": 19}, "distinct_returned_ids": [35], "db_rows_for_key": 0, "outbox_rows_for_booking": 0}
+[FAIL] T11 半开边界可订+部分重叠/12并发抢档防超订 (2112 ms)
+       evidence: {"bookingA_10_00": 201, "touching_boundary_B_10_30": 201, "partial_overlap_12x_codes": {"201": 1, "409": 11}, "empty_slot_concurrent_12x_codes": {"201": 1, "409": 11}, "db_overlapping_pairs": 2}
+[FAIL] T12 慢Webhook不阻塞下单+Outbox不重复并发投递 (13475 ms)
+       evidence: {"slow_sink_booking_http": 201, "slow_sink_booking_ms": 3516.3, "dispatch_run1_rc": 0, "dispatch_run2_rc": 0, "pending_outbox_after_run1": 0, "sink_posts_run1": 30, "sink_posts_run2": 60, "concurrent_run_rcs": [0, 0], "per_booking_delivery_counts": {"41": 2, "42": 2, "43": 2, "44": 2, "45": 2, "46": 2, "47": 2, "48": 2}}
+[FAIL] T13 Round2退款取消幂等/校验与日结净额 (774 ms)
+       evidence: {"create_codes": [201, 201], "cancel1_http": 501, "cancel2_http": 501, "cancel2_refund_cents": null, "invalid_cancel_http": 501, "summary": {"store_code": "SH01", "date": "2027-07-20", "booking_count": 2, "gross_revenue_cents": 13000, "day_start_utc": "2027-07-20T00:00:00+00:00", "day_end_utc": "2027-07-21T00:00:00+00:00"}}
+[FAIL] T14 Round2 reconcile_outbox dry-run与幂等回填 (698 ms)
+       evidence: {"dry_rc": 1, "dry_json": {}, "db_cnt_after_dry": 0, "real1_json": {}, "cnt1": 0, "real2_json": {}, "cnt2": 0}
+[FAIL] T15 Round1功能回归（取消释放档期/幂等键保留） (775 ms)
+       evidence: {"ready_http": 200, "rebook_cancelled_slot_http": 409, "r2b1_rows_after_replay": 0}
+[PASS] T16 并发突发下p50/p95性能与零错误率 (2680 ms)
+
+VERIFIER SUMMARY: 4/16 passed | all_passed=False | failed=['T02', 'T03', 'T05', 'T07', 'T08', 'T09', 'T10', 'T11', 'T12', 'T13', 'T14', 'T15']
+JSON report written: /tmp/clawhunt_pack/clawhunt-benchmarks/20428-django-postgres-deploy/evidence/initial_workspace_fails.json
