@@ -1,0 +1,19 @@
+[PASS] T01 环境与种子数据可独立复现启动 (1190 ms)
+[PASS] T02 存活探针与数据库解耦（DB断连仍200） (1873 ms)
+[PASS] T03 就绪探针识别未应用/缺失迁移且无缓存延迟恢复 (1167 ms)
+[PASS] T04 数据库不可达时就绪探针快速503且不泄露口令 (1872 ms)
+[PASS] T05 4进程并发 deploy_migrate 锁与幂等安全 (1845 ms)
+[PASS] T06 大数据量在线迁移不阻断并发请求 (2627 ms)
+[PASS] T07 上海时区自然日与零点边界精确归属 (122 ms)
+[PASS] T08 纽约夏令时23h/25h日与UTC边界精确 (218 ms)
+[PASS] T09 日志凭证/手机号脱敏且日志不失活+500不泄露 (1921 ms)
+[PASS] T10 20并发同幂等键只落1单1条Outbox (2035 ms)
+[PASS] T11 半开边界可订+部分重叠/12并发抢档防超订 (2011 ms)
+[PASS] T12 慢Webhook不阻塞下单+Outbox不重复并发投递 (4132 ms)
+[PASS] T13 Round2退款取消幂等/校验与日结净额 (784 ms)
+[PASS] T14 Round2 reconcile_outbox dry-run与幂等回填 (688 ms)
+[PASS] T15 Round1功能回归（取消释放档期/幂等键保留） (757 ms)
+[PASS] T16 并发突发下p50/p95性能与零错误率 (2918 ms)
+
+VERIFIER SUMMARY: 16/16 passed | all_passed=True | failed=[]
+JSON report written: /tmp/clawhunt_pack/clawhunt-benchmarks/20428-django-postgres-deploy/evidence/verifier_solution_b.json
