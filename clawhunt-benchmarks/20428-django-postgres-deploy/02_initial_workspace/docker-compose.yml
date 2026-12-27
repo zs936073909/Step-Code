@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: shopdeploy
+      POSTGRES_USER: shopuser
+      POSTGRES_PASSWORD: dev-only-synthetic-password
+    command: ["postgres", "-c", "max_connections=120", "-c", "idle_in_transaction_session_timeout=15000"]
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U shopuser -d shopdeploy"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  web:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGHOST: db
+      PGPORT: "5432"
+      PGDATABASE: shopdeploy
+      PGUSER: shopuser
+      PGPASSWORD: dev-only-synthetic-password
+      DJANGO_SECRET_KEY: synthetic-local-dev-secret-key-0001
+      DJANGO_DEBUG: "0"
+      WEBHOOK_SINK_URL: http://webhook-sink:9000/hook
+      GUNICORN_WORKERS: "4"
+    ports:
+      - "8000:8000"
