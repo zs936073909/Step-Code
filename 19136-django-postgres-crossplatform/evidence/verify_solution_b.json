@@ -1,0 +1,277 @@
+{
+  "problem_id": 19136,
+  "workspace": "/tmp/ev19136_rm5h3jtm/solution_b",
+  "started_at": "2026-12-28T18:23:39+08:00",
+  "tests": [
+    {
+      "id": "C05",
+      "group": "C",
+      "name": "seed_demo 幂等（3/36/8）",
+      "passed": true,
+      "ms": 437,
+      "detail": "seed_demo 连跑两次幂等：sites=3 seats=36 reservations=8"
+    },
+    {
+      "id": "A01",
+      "group": "A",
+      "name": "PC 默认信封与排序",
+      "passed": true,
+      "ms": 22,
+      "detail": "count=36 page_size=20 keys ok order ok sample_price=16.00"
+    },
+    {
+      "id": "A02",
+      "group": "A",
+      "name": "Mobile UA 自动路由 h5",
+      "passed": true,
+      "ms": 18,
+      "detail": "Mobile UA → h5 信封 size=10 keys ok"
+    },
+    {
+      "id": "A03",
+      "group": "A",
+      "name": "H5 头归一/默认 size=10/size=50/越界页",
+      "passed": true,
+      "ms": 30,
+      "detail": "header 大小写/空格归一、默认 size=10、size=50 全量、末页 6 条 has_next=False、越界页空列表 ok"
+    },
+    {
+      "id": "A04",
+      "group": "A",
+      "name": "小程序信封/字段/单位/zoneLabel",
+      "passed": true,
+      "ms": 8,
+      "detail": "code=0 data{list,nextCursor,total} camelCase priceCents int zoneLabel ok"
+    },
+    {
+      "id": "A05",
+      "group": "A",
+      "name": "未知平台头 400 unsupported_platform",
+      "passed": true,
+      "ms": 2,
+      "detail": "未知平台头 → 400 unsupported_platform（seats 与 reservations 均生效）"
+    },
+    {
+      "id": "A06",
+      "group": "A",
+      "name": "H5 分页参数校验",
+      "passed": true,
+      "ms": 7,
+      "detail": "h5 分页越界 400 invalid_page_size/invalid_page；page=2 元数据正确"
+    },
+    {
+      "id": "A07",
+      "group": "A",
+      "name": "H5 字段投影与 zone_label/price_yuan 全量对账",
+      "passed": true,
+      "ms": 9,
+      "detail": "36 座位 zone_label 三种映射与 price_yuan 两位小数全部正确、排序一致"
+    },
+    {
+      "id": "A08",
+      "group": "A",
+      "name": "H5 available_now 全量对账（营业时段+实时占用）",
+      "passed": true,
+      "ms": 28,
+      "detail": "now=18:23 36 座位 available_now 全量对账一致（当前不可用 1 个）"
+    },
+    {
+      "id": "A09",
+      "group": "A",
+      "name": "小程序游标分页全量遍历",
+      "passed": true,
+      "ms": 37,
+      "detail": "limit=7 → 6 页，36 个 id 无重无漏且顺序 = (site_code, code, id)；默认 limit=20"
+    },
+    {
+      "id": "A10",
+      "group": "A",
+      "name": "小程序非法 cursor / limit 校验",
+      "passed": true,
+      "ms": 4,
+      "detail": "非法/伪造 cursor → 400 invalid_cursor；limit 越界 → 400 invalid_page_size"
+    },
+    {
+      "id": "A11",
+      "group": "A",
+      "name": "预约列表三端时间格式与投影（miniapp +08:00 / h5 无手机号）",
+      "passed": true,
+      "ms": 14,
+      "detail": "miniapp 8 条预约 camelCase/ISO+08:00/reference 正确；h5 精简投影（无 phone）"
+    },
+    {
+      "id": "A12",
+      "group": "A",
+      "name": "小程序 camelCase 创建 → 入库 UTC 往返",
+      "passed": true,
+      "ms": 18,
+      "detail": "miniapp camelCase 入参 → 201，入库 UTC 01:00–03:00Z source=miniapp，列表可见 ref=R-8A903E97"
+    },
+    {
+      "id": "A13",
+      "group": "A",
+      "name": "end≤start → invalid_range 且不入库",
+      "passed": true,
+      "ms": 13,
+      "detail": "h5 / miniapp end≤start → 400 invalid_range 且未入库"
+    },
+    {
+      "id": "A14",
+      "group": "A",
+      "name": "非整点/超时长 → invalid_slot",
+      "passed": true,
+      "ms": 12,
+      "detail": "09:30 非整点 / 5 小时 → 400 invalid_slot；整点 1 小时 201"
+    },
+    {
+      "id": "A15",
+      "group": "A",
+      "name": "营业时间边界（含 24h 店闭店边界）",
+      "passed": true,
+      "ms": 29,
+      "detail": "SH-01 07:00/21–23/跨日被拒；SZ-01 23:00–24:00 成功且落库为次日 00:00"
+    },
+    {
+      "id": "A16",
+      "group": "A",
+      "name": "手机号校验 invalid_phone",
+      "passed": true,
+      "ms": 11,
+      "detail": "5 种非法手机号 → 400 invalid_phone"
+    },
+    {
+      "id": "A17",
+      "group": "A",
+      "name": "坏 JSON / 无偏移时间 / 未知座位 / 空姓名",
+      "passed": true,
+      "ms": 14,
+      "detail": "坏 JSON/invalid_datetime/未知座位 404/invalid_customer_name 均按错误码返回"
+    },
+    {
+      "id": "A18",
+      "group": "A",
+      "name": "PC 端规则错误统一信封",
+      "passed": true,
+      "ms": 17,
+      "detail": "pc 端规则校验同样使用统一错误信封（invalid_range / seat_conflict）"
+    },
+    {
+      "id": "B01",
+      "group": "B",
+      "name": "20 并发同单仅 1 成功",
+      "passed": true,
+      "ms": 106,
+      "detail": "20 线程齐射同一时段：201×1 + 409 seat_conflict×19，DB 仅 1 行"
+    },
+    {
+      "id": "B02",
+      "group": "B",
+      "name": "12 并发交叠区间仅 1 成功",
+      "passed": true,
+      "ms": 46,
+      "detail": "12 线程齐射两两重叠（08–12 区间族）：201×1 + 409×11，DB 仅 1 行"
+    },
+    {
+      "id": "B03",
+      "group": "B",
+      "name": "相邻时段并发双双成功（无误杀）",
+      "passed": true,
+      "ms": 23,
+      "detail": "相邻时段 14–15 / 15–16 并发：双 201，无误杀（半开区间语义正确）"
+    },
+    {
+      "id": "B04",
+      "group": "B",
+      "name": "cancelled 释放时段",
+      "passed": true,
+      "ms": 28,
+      "detail": "cancelled 不占时段：取消后同窗可再订，DB = booked 1 + cancelled 1"
+    },
+    {
+      "id": "C01",
+      "group": "C",
+      "name": "PC 座位分页回归",
+      "passed": true,
+      "ms": 8,
+      "detail": "PC 端数字分页 1..100、默认 20、字段集不变"
+    },
+    {
+      "id": "C02",
+      "group": "C",
+      "name": "PC 预约列表旧格式回归",
+      "passed": true,
+      "ms": 9,
+      "detail": "PC 端预约列表 seat_id=73 date=2026-12-27 count=1 旧格式未变"
+    },
+    {
+      "id": "C03",
+      "group": "C",
+      "name": "PC snake_case 创建回归",
+      "passed": true,
+      "ms": 15,
+      "detail": "PC 端 snake_case + 本地时间文本创建 201，字段/格式兼容旧版"
+    },
+    {
+      "id": "C04",
+      "group": "C",
+      "name": "healthz 与 /dashboard/ 回归",
+      "passed": true,
+      "ms": 6,
+      "detail": "/healthz 200；/dashboard/ 仍渲染 PC 三栏看板"
+    },
+    {
+      "id": "C06",
+      "group": "C",
+      "name": "h5 创建信封与 source 记录",
+      "passed": true,
+      "ms": 27,
+      "detail": "h5 201 精简信封 + ISO 时间；DB source 按渠道记 h5/pc"
+    },
+    {
+      "id": "D01",
+      "group": "D",
+      "name": "/m/ H5 页面结构标记",
+      "passed": true,
+      "ms": 6,
+      "detail": "/m/ 200 (1940B) viewport/data-role/X-Client-Platform/api 引用齐全"
+    },
+    {
+      "id": "D02",
+      "group": "D",
+      "name": "/m/ 响应式 CSS 断点与 44px 触控目标",
+      "passed": true,
+      "ms": 8,
+      "detail": "CSS 2082 字符：三档 @media 断点、44px 触控目标、单列布局声明齐全"
+    },
+    {
+      "id": "D03",
+      "group": "D",
+      "name": "436 座位大数据游标遍历 + 中途插入稳定",
+      "passed": true,
+      "ms": 161,
+      "detail": "436 座位 limit=50 → 9 页无重无漏顺序正确；翻页中途插入新行第二页仍 200 且无重复"
+    },
+    {
+      "id": "D04",
+      "group": "D",
+      "name": "date 过滤按 +08:00 自然日切分",
+      "passed": true,
+      "ms": 15,
+      "detail": "date 过滤按 Asia/Shanghai 自然日切分：00:00 单归 12-31 而非 UTC 的 12-30"
+    }
+  ],
+  "environment": {
+    "python": "3.11.2",
+    "django_check": "ok",
+    "postgres": "15.20 (Debian 15.20-0+deb12u1)",
+    "gunicorn": "4 workers x 4 threads (gthread)",
+    "seeded": true,
+    "tz": "Asia/Shanghai",
+    "now": "2026-12-28T18:23:40+08:00"
+  },
+  "total": 32,
+  "passed": 32,
+  "failed": 0,
+  "failed_ids": [],
+  "exit_code": 0
+}
