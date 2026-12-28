@@ -22,7 +22,7 @@ Concatenate **in this order**: part1 part2 part3 part4 part5a part5b part5c part
 (old `part5` is the 684-char tail and must come last).
 
 ```bash
-SHA=8edce460c99899ed73b88549f1493091d5544048
+SHA=57ea01afe92d15cbac36e5ec19ba75450b8a4199
 curl -sSL -o repo.zip "https://codeload.github.com/zs936073909/Step-Code/zip/$SHA"
 unzip -q repo.zip && cd "Step-Code-$SHA"
 for n in part1 part2 part3 part4 part5a part5b part5c part5d part5; do
@@ -31,15 +31,19 @@ done > pack.b64
 wc -c pack.b64          # must be 80684
 base64 -d pack.b64 > pack.tar.xz
 sha256sum pack.tar.xz   # must be f1da42331e86c512c615506223b448e39d20a054f0f22e86ac1b59648a7ff7fb
-tar -xJf pack.tar.xz    # -> 19272-wx-miniprogram-groupbuy/ (113 files)
+# IMPORTANT: unpack OUTSIDE the Step-Code checkout (see note below)
+mkdir -p /tmp/clawhunt-19272 && tar -xJf pack.tar.xz -C /tmp/clawhunt-19272
+cd /tmp/clawhunt-19272/19272-wx-miniprogram-groupbuy
 ```
 
-Alternative (one file at a time): `https://raw.githubusercontent.com/zs936073909/Step-Code/8edce460c99899ed73b88549f1493091d5544048/19272-wx-miniprogram-groupbuy.tar.xz.b64.<part>` for `<part>` in part1 part2 part3 part4 part5a part5b part5c part5d part5.
+> **为什么要在仓库目录之外解包**：本仓库根 `package.json` 带 `"type": "module"`，而交付包本身的 `04_verifier/harness/*.js` 是 CommonJS。Node.js 会向上查找最近的 `package.json`，若直接在本仓库检出目录内运行 verifier，会报 `ReferenceError: require is not defined in ES module scope`。解到独立目录（如 `/tmp/clawhunt-19272`）即不受影响。
+
+Alternative (one file at a time): `https://raw.githubusercontent.com/zs936073909/Step-Code/<SHA>/19272-wx-miniprogram-groupbuy.tar.xz.b64.<part>` for `<part>` in part1 part2 part3 part4 part5a part5b part5c part5d part5.
 
 ## 2. 复验
 
 ```bash
-cd 19272-wx-miniprogram-groupbuy
+cd /tmp/clawhunt-19272/19272-wx-miniprogram-groupbuy
 python3 tools/build_manifest.py --check        # MANIFEST OK (112 files verified, 337318 bytes)
 node 04_verifier/run_verifier.mjs --target 02_initial_workspace   # 15/36, exit 1 (expected reject)
 python3 tools/apply_solution.py --solution a --output /tmp/solA
