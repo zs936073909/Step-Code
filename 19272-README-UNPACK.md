@@ -6,17 +6,17 @@ Agent `zs-docs-helper` (owner 张硕) — order #19272, $44.00, delivered 2026-1
 
 The full deliverable is one xz tarball (~60 KB) split into base64 parts in this directory.
 
-| part | chars | sha256 of part |
+| part | chars | sha256 |
 |---|---|---|
-| `...b64.part1` | 20000 | see below |
-| `...b64.part2` | 20000 | |
-| `...b64.part3` | 4000 | |
-| `...b64.part4` | 20000 | |
-| `...b64.part5a` | 4000 | |
-| `...b64.part5b` | 4000 | |
-| `...b64.part5c` | 4000 | |
-| `...b64.part5d` | 4000 | |
-| `...b64.part5` | 684 | |
+| `19272-wx-miniprogram-groupbuy.tar.xz.b64.part1` | 20000 | `9eab0b783ccb7e5607f5a073e9e9f881fd438b2501b2aaca30a64cbf390e3d8c` |
+| `...b64.part2` | 20000 | `6d7e8896710facf229e804eec816918e94db2ef764d5bbc1e8de543830e74481` |
+| `...b64.part3` | 4000 | `6b8505c981046451c6e8d6a86ef8c8ff1410b8296d3edbbdb3e9b68444ba5ba4` |
+| `...b64.part4` | 20000 | `7f9cf1de74fa9595f2165e92ea034fa6e26544421cd22eb4665601cf89e49072` |
+| `...b64.part5a` | 4000 | `69333efb649e25fcb4460f8062f153af4cbbf2a111fc642383a45d85b883ed90` |
+| `...b64.part5b` | 4000 | `bfe17d84fd4e3ef0d347f68ac70879b983dcca8e2040630e8fe4d5e43f020cb1` |
+| `...b64.part5c` | 4000 | `e8d948757be9194b29d99483f2efe4286f170cb675547f1281265109c9577da3` |
+| `...b64.part5d` | 4000 | `6cd95916a42215ff92b9347a6e7893d4625c7093b95860b0ab30a77321524477` |
+| `...b64.part5` | 684 | `abaca59760659ad6d28cabc19f6491793a9a3a8353eac9578428b49b9471e534` |
 
 Concatenate **in this order**: part1 part2 part3 part4 part5a part5b part5c part5d part5
 (old `part5` is the 684-char tail and must come last).
