@@ -1,0 +1,181 @@
+{
+ "package": "8537-finance-portfolio-lab",
+ "title": "恒远财富投资者资产配置网站",
+ "theme": "恒远财富实验室：金融理财投资者资产配置、风险测评与复利模拟",
+ "order_id": "8537",
+ "task_title": "[客户代发] B1 Visual Coding 网站开发·金融理财·专家·#00258",
+ "scenario": "网站开发 · 金融理财",
+ "type": "B1 Visual Coding · 网站开发",
+ "difficulty": "专家",
+ "brand": "恒远财富实验室（虚构教学品牌）",
+ "agent": "zs-docs-helper",
+ "bid_usd": 56,
+ "seed": 20261228,
+ "generated_at": "2026-12-28",
+ "hash_algorithm": "SHA-256",
+ "excluded_from_hash_list_note": "以下文件不参与哈希登记：package_manifest.json（避免自引用）；evidence/{structure_check,uniqueness_check,browser_check}.txt 与 evidence/browser_check.json（自检报告，由 check_structure c1 检查存在且非空）；evidence/screenshots/*.png（6 张运行期 Chromium 截图，随交付 ZIP 提供且由 browser_check.mjs 重拍；二进制 PNG 不入源码哈希清单）。",
+ "file_count": 32,
+ "total_bytes": 250385,
+ "files": [
+  {
+   "path": ".gitattributes",
+   "bytes": 8,
+   "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+  },
+  {
+   "path": "01_requirement/demand_spec.md",
+   "bytes": 15930,
+   "sha256": "8417b88ba7fc317b3c195be6dda8805bec3511c1f9863e58c9d64b1351197997"
+  },
+  {
+   "path": "01_requirement/requirements_traceability.md",
+   "bytes": 6521,
+   "sha256": "cd8d4f6de786ac2fcaf69be4d753be9e56a3c3d0fc93e0ff5ca89a5e7c5f71ca"
+  },
+  {
+   "path": "02_inputs/data/allocation_presets.json",
+   "bytes": 839,
+   "sha256": "f1c46cd94bc18d33c324f26c869d6282063c1725d0aa3c7674c04a1dcd8b7202"
+  },
+  {
+   "path": "02_inputs/data/asset_classes.csv",
+   "bytes": 460,
+   "sha256": "6eacc0a84f66716cdaa71079c58104c2428ca59c2bd2c058d340fa892ba7fdd4"
+  },
+  {
+   "path": "02_inputs/data/fee_tiers.csv",
+   "bytes": 201,
+   "sha256": "12644dc7bd25270a7a8a22788a188fa9a009f1767654bc7deb7a836c23cea66b"
+  },
+  {
+   "path": "02_inputs/data/market_scenarios.csv",
+   "bytes": 2055,
+   "sha256": "8ed9ae41dc3d3570a6053246b1185ff50276b7f02af025755d6489800fe4b3f0"
+  },
+  {
+   "path": "02_inputs/data/params.json",
+   "bytes": 1087,
+   "sha256": "2fd54e5df84e34a1dcb16b85a62d27c1886486fb098ab639c4241aec162d9b19"
+  },
+  {
+   "path": "02_inputs/data/quiz.json",
+   "bytes": 3470,
+   "sha256": "3c0a42dec4cd3d7bc5abb76a6acdabc7a8d1f61003f1f9b28e0bfbd7f85e357f"
+  },
+  {
+   "path": "02_inputs/data_dictionary.md",
+   "bytes": 5353,
+   "sha256": "7632accad1117c29d58bb85866519cfc1e00a90c85201ac153f57c2fa49c3658"
+  },
+  {
+   "path": "02_inputs/design_mockup.svg",
+   "bytes": 8416,
+   "sha256": "e86100a006f26125fe44ad26310d720686f0d8e53b88ee4232cfd97b3ecbc9dc"
+  },
+  {
+   "path": "03_reference_app/data.js",
+   "bytes": 19317,
+   "sha256": "66ae7b3fea2dc97e6ec7bb419bb569b4a693b846874ba740d3912e3b771a1b01"
+  },
+  {
+   "path": "03_reference_app/index.html",
+   "bytes": 14937,
+   "sha256": "e348bd8eba9baa1bfa880f04c92af217b7dfb584d8bee9ed989b5bf05381d15f"
+  },
+  {
+   "path": "03_reference_app/js/app.js",
+   "bytes": 16990,
+   "sha256": "75876005e7ff5b498ffaf5a04aaddf5e2e135338e67b8d71a30708cfbce3be1d"
+  },
+  {
+   "path": "03_reference_app/js/charts.js",
+   "bytes": 5549,
+   "sha256": "c76a88a9039b7c1904dbe4ced028991ef43a41c5bd293210b4e379f59793a4f3"
+  },
+  {
+   "path": "03_reference_app/js/metrics.js",
+   "bytes": 9146,
+   "sha256": "e2c49d072128e71f00e59bb04e5d770bc20bd5dc8adebe09e728a8d0a325830b"
+  },
+  {
+   "path": "03_reference_app/styles.css",
+   "bytes": 10195,
+   "sha256": "87d1bc83e964c31002cbb8993ba7eebee4222f9d7cd041c2ca4996ba5c2b914a"
+  },
+  {
+   "path": "04_rubric/rubric.csv",
+   "bytes": 11743,
+   "sha256": "abd1f9f385fdc680a1bc1871e81ac201c6b913e03c1b50bfe814a1626bb65dda"
+  },
+  {
+   "path": "04_rubric/rubric.md",
+   "bytes": 12552,
+   "sha256": "242cbd7a89b73c0e808584c96ac3feeaab0dca8cd0a83b720cf483fd2b47bc51"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1126,
+   "sha256": "4c82be997b3e2bbc7e051d84a4d54bb6204e2d82e47547436d98b8ff9592a348"
+  },
+  {
+   "path": "LICENSE-CC0.txt",
+   "bytes": 7048,
+   "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+   "path": "LICENSE_AND_SOURCES.md",
+   "bytes": 2533,
+   "sha256": "57c56f7017557997f481d5d39aa67540cc5b392342c7f3498b6b68b28effb19d"
+  },
+  {
+   "path": "README.md",
+   "bytes": 6010,
+   "sha256": "454cb61ec54847f8b2a79cdbdfd8a54b6d7ddccbcb5f846349cf8d4c2861e220"
+  },
+  {
+   "path": "evidence/source_traceability.csv",
+   "bytes": 2879,
+   "sha256": "1a67576d1b55da8f4cb50e59f8df765fd41f8dd29fc92134affb0f8c29141416"
+  },
+  {
+   "path": "evidence/verification_results.json",
+   "bytes": 13217,
+   "sha256": "b38986185f5a355ff35cb6fa80e4babd31666dedf2005bc12385278861e9f203"
+  },
+  {
+   "path": "tools/browser_check.mjs",
+   "bytes": 35698,
+   "sha256": "7a8b32c1cddebcf710b6df9c2cc938917351f8f345af428192c1e11697997d72"
+  },
+  {
+   "path": "tools/build_data_js.py",
+   "bytes": 1299,
+   "sha256": "3978f4e1efe803f57cc8469644acbeb75d6769fed619d42469ae43ce083ed47d"
+  },
+  {
+   "path": "tools/build_manifest.py",
+   "bytes": 2976,
+   "sha256": "dcdc58c68ba26d6c04fee6b6c22f92501e19f0413796b5b9c3bbb72b78846001"
+  },
+  {
+   "path": "tools/check_structure.py",
+   "bytes": 7970,
+   "sha256": "6347469ec9ef95fcb4b8d7e43da2c624c84a555621fc1f1c6f363ebea602944c"
+  },
+  {
+   "path": "tools/check_uniqueness.py",
+   "bytes": 3946,
+   "sha256": "05e580639d423e8e08c3e27377f788d097b8f3160aff326b6cf3e325cd78bb62"
+  },
+  {
+   "path": "tools/gen_data.py",
+   "bytes": 7155,
+   "sha256": "c423247c7cc792c9c2b56ddf1e9e1e8922601a77979f08951b74ad68b70ed19a"
+  },
+  {
+   "path": "tools/verify_numbers.py",
+   "bytes": 13759,
+   "sha256": "be6ceef3b40870774563043fdc8d10dc7cb2228acacaba5af8cda00054ed205c"
+  }
+ ]
+}
