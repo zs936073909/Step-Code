@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>拾光自习室 · 门店座位看板（PC）</title>
+  {% load static %}<link rel="stylesheet" href="{% static 'rooms/pc.css' %}">
+</head>
+<body>
+  <header class="pc-header"><h1>拾光自习室</h1><span class="sub">门店座位看板 · 桌面端</span></header>
+  <div class="pc-toolbar">
+    <button type="button" id="btn-refresh">刷新</button>
+    <span id="summary" class="sub"></span>
+  </div>
+  <main class="pc-grid" id="site-grid">
+    {% for site in sites %}
+    <section class="pc-site" data-site="{{ site.code }}">
+      <h2>{{ site.name }}</h2>
+      <div class="hours">{{ site.code }} · {{ site.open_hour }}:00–{{ site.close_hour }}:00</div>
+      <table class="pc-table"><thead><tr><th>座位</th><th>区域</th><th>插座</th><th>价格(元/时)</th></tr></thead>
+        <tbody data-seat-table="{{ site.code }}"></tbody></table>
+    </section>
+    {% endfor %}
+  </main>
+  <footer class="pc-footer">数据来源：/api/v1/seats/（现网仅 PC 端契约）</footer>
+  <script>
+    fetch('/api/v1/seats/?page=1&page_size=100').then(function (r) { return r.json(); }).then(function (data) {
+      document.getElementById('summary').textContent = '共 ' + data.count + ' 个座位';
+      (data.results || []).forEach(function (s) {
+        var tb = document.querySelector('[data-seat-table="' + s.site_code + '"]');
+        if (!tb) return;
+        var tr = document.createElement('tr');
+        tr.innerHTML = '<td>' + s.code + '</td><td>' + s.zone + '</td><td>' + (s.has_power ? '有' : '无') + '</td><td class="price">¥' + s.hourly_price_yuan + '</td>';
+        tb.appendChild(tr);
+      });
+    });
+    document.getElementById('btn-refresh').addEventListener('click', function () { location.reload(); });
+  </script>
+</body>
+</html>

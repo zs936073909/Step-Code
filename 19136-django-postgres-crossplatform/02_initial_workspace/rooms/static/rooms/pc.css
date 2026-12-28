@@ -1,0 +1,16 @@
+/* 拾光自习室 PC 端看板样式：仅面向桌面浏览器（≥1200px 固定三栏，无媒体查询与响应式规则） */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; background: #f4f1ea; color: #2b2a26; }
+.pc-header { width: 1200px; margin: 0 auto; padding: 24px 0 8px; display: flex; align-items: baseline; gap: 16px; }
+.pc-header h1 { font-size: 28px; margin: 0; letter-spacing: 2px; }
+.pc-header .sub { color: #8a6d3b; font-size: 14px; }
+.pc-toolbar { width: 1200px; margin: 0 auto; padding: 8px 0 16px; display: flex; gap: 12px; }
+.pc-toolbar button { height: 34px; padding: 0 18px; border: 1px solid #c9a227; background: #fff; border-radius: 4px; cursor: pointer; }
+.pc-grid { width: 1200px; margin: 0 auto 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.pc-site { background: #fff; border: 1px solid #e2d9c3; border-radius: 6px; padding: 16px; }
+.pc-site h2 { font-size: 18px; margin: 0 0 4px; }
+.pc-site .hours { font-size: 12px; color: #777; margin-bottom: 12px; }
+.pc-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.pc-table th, .pc-table td { border-bottom: 1px solid #eee; padding: 6px 4px; text-align: left; }
+.pc-table td.price { color: #9c6b00; font-weight: 600; }
+.pc-footer { width: 1200px; margin: 0 auto 24px; font-size: 12px; color: #999; }
