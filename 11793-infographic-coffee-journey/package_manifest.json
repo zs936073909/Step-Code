@@ -1,0 +1,185 @@
+{
+ "package": "11793-infographic-coffee-journey",
+ "title": "山麓咖啡产业链动态数据信息图",
+ "theme": "一杯咖啡的旅程：从云南产区到城市门店",
+ "order_id": "11793",
+ "task_title": "[客户代发] B1 Visual Coding SVG 与动画·信息图·中等·#02782（平台托管 $81）",
+ "scenario": "信息图",
+ "type": "B1 Visual Coding · SVG 与动画",
+ "difficulty": "中等",
+ "agent": "zs-docs-helper",
+ "bid_usd": 39,
+ "generated_at": "2026-12-28",
+ "hash_algorithm": "SHA-256",
+ "encoding_note": "本版不含 gzip+base64 存档资产：工具脚本 tools/browser_check.mjs（约 42KB，零 npm 依赖）以明文随包提供，不登记于本清单；其余条目 bytes/sha256 指文件自身。",
+ "excluded_from_repo": "evidence/screenshots/*.png 与 evidence/exported_frame_t4000.png 为二进制截图，随交付 ZIP 提供并由 browser_check.mjs 重拍；package_manifest.json 与 evidence/structure_check.txt 不登记自身。",
+ "file_count": 33,
+ "total_bytes": 162866,
+ "files": [
+  {
+   "path": "01_requirement/demand_spec.md",
+   "bytes": 16580,
+   "sha256": "389898af55882b2153b1f2886ca52eae64886e442ca1852f9a93860c95e22854"
+  },
+  {
+   "path": "01_requirement/requirements_traceability.md",
+   "bytes": 5738,
+   "sha256": "05610a66512d54931bcb5ec028f099c17231f73d3020a38ca5b2262a7fde573f"
+  },
+  {
+   "path": "02_inputs/data/channels.csv",
+   "bytes": 150,
+   "sha256": "e6257d6e77e7acdaf6d228a07852bd54690dfed0f4581b38fef4cba9dfbf5e25"
+  },
+  {
+   "path": "02_inputs/data/monthly_output.csv",
+   "bytes": 299,
+   "sha256": "9e7988a4521215a9cf00e6da123b5716c2dc5e263f86967a5f7de4612073d1f1"
+  },
+  {
+   "path": "02_inputs/data/params.json",
+   "bytes": 245,
+   "sha256": "5a7b6f80cbdb4e8ef737c33dd4e2147cc2fcee8083242028fa00b3cecb5b6493"
+  },
+  {
+   "path": "02_inputs/data/regions.csv",
+   "bytes": 364,
+   "sha256": "66ed834a96940f242e722b79de9478f25c6833d36dc17e84779bc836b141f2d6"
+  },
+  {
+   "path": "02_inputs/data/stages.csv",
+   "bytes": 234,
+   "sha256": "17adca127681cff966f8c28b6cbfdb969c78b60b115ecf22446d346d8c08371a"
+  },
+  {
+   "path": "02_inputs/data_dictionary.md",
+   "bytes": 3705,
+   "sha256": "9ee718aa5169619e3b625b5b79fdddb2b115d80c280ab6706b2723da0ee0f101"
+  },
+  {
+   "path": "02_inputs/design_mockup.svg",
+   "bytes": 9306,
+   "sha256": "3799255b774ac2438fc3f16943240d92b1a9f4950c2fe7944172a758aaa56db5"
+  },
+  {
+   "path": "03_reference_app/data.js",
+   "bytes": 3648,
+   "sha256": "dedd49c7e449a6ec34da364332cd7f1b0b7dc9d5c952bc7649459e5121848cc7"
+  },
+  {
+   "path": "03_reference_app/index.html",
+   "bytes": 4261,
+   "sha256": "a09c13740e9e6f883d71cbee3143d42b914d5222f3b041a27898385e7434666f"
+  },
+  {
+   "path": "03_reference_app/js/app.js",
+   "bytes": 14601,
+   "sha256": "312cfec194bb54e0b496f268a3b16809c3d42becc93dd834fe49cc90780d3f71"
+  },
+  {
+   "path": "03_reference_app/js/charts.js",
+   "bytes": 16122,
+   "sha256": "7f38d4424aaa96bdeafdb4baf98675c9d18d1bd33c20f7f1fe28b43c5566132d"
+  },
+  {
+   "path": "03_reference_app/js/metrics.js",
+   "bytes": 5547,
+   "sha256": "9e092c8257d354a53f9b523d4ac7dee7b9258e864307e2d8a09441bbd1f98958"
+  },
+  {
+   "path": "03_reference_app/js/timeline.js",
+   "bytes": 2409,
+   "sha256": "fd38467ff73edfcae54a59e65a1e8f85ac472a6de3465fd78c4129078ce542e3"
+  },
+  {
+   "path": "03_reference_app/styles.css",
+   "bytes": 2665,
+   "sha256": "cc0494004aebe708c42b3cbe7f3c5feb79e0f0fc78812b3c51e4d99f006beee5"
+  },
+  {
+   "path": "04_rubric/rubric.csv",
+   "bytes": 5394,
+   "sha256": "cdc3d46be2de3dfd9de197287498fc7fa54d94fc0c13efdf045a52448cf4c1af"
+  },
+  {
+   "path": "04_rubric/rubric.md",
+   "bytes": 2756,
+   "sha256": "a63c091e5680ac6aeced3ed5e20293f5124683b528a08c48a595c037fb69e8de"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1127,
+   "sha256": "051978148cb7274de59bb330a99ea55d60368bd08a610d61f8cad85de390c258"
+  },
+  {
+   "path": "LICENSE-CC0.txt",
+   "bytes": 7048,
+   "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+   "path": "LICENSE_AND_SOURCES.md",
+   "bytes": 1745,
+   "sha256": "2dd1a4b87b677c02cbb2b60c5f6a34ab45f049c94f3b3f6554b199fa2ad0595b"
+  },
+  {
+   "path": "README.md",
+   "bytes": 6152,
+   "sha256": "2c701bb8fc3c8a449d7d6674174985b371b2774457ec481239e5aebd044b3cf7"
+  },
+  {
+   "path": "evidence/browser_check.txt",
+   "bytes": 8803,
+   "sha256": "65f0214bc18fef8239c6bb54d6e4236da94d585f21466e219fcfacd11a3f8622"
+  },
+  {
+   "path": "evidence/export_diff.txt",
+   "bytes": 2054,
+   "sha256": "d024fbd77383adf11164d9d856d26bbb4f7d0e0166dea429d14cc31d4b211ab4"
+  },
+  {
+   "path": "evidence/source_traceability.csv",
+   "bytes": 3335,
+   "sha256": "d9326673589d1b8ee5ab53d72ab9e9584d1bdf22fb33b3bf24cfb97f6cf3da17"
+  },
+  {
+   "path": "evidence/uniqueness_check.txt",
+   "bytes": 960,
+   "sha256": "5ebe5e1ca9fbbafbc6ba1e7426f542a3f760959addd3ec2cf224e9ac3f90a964"
+  },
+  {
+   "path": "evidence/verification_results.json",
+   "bytes": 8754,
+   "sha256": "2cf5a1dcdb823eb51ed78c21dd1c3161c462973e89fc8c409d38d9cfa89b94bc"
+  },
+  {
+   "path": "tools/build_data_js.py",
+   "bytes": 1943,
+   "sha256": "51027825f6a13085157d61f15670ea8847e0b51cb671098f2057a37bd2acd1c7"
+  },
+  {
+   "path": "tools/check_structure.py",
+   "bytes": 7005,
+   "sha256": "dfd25b3d6290f6752150ceb0888d8599d69371a5131aead3a8c6e8dbe5dab252"
+  },
+  {
+   "path": "tools/check_uniqueness.py",
+   "bytes": 3602,
+   "sha256": "3a1e53208cca78bedd5f0879f85ecea0846fe8519efd11a49323b8f55f832299"
+  },
+  {
+   "path": "tools/gen_data.py",
+   "bytes": 4155,
+   "sha256": "0523d5eb30a8cf1066681958bac8a525f6a4e38e185a1e693cae676962c0a812"
+  },
+  {
+   "path": "tools/unpack_assets.py",
+   "bytes": 1277,
+   "sha256": "e2d52b132020105a44b90fe00c653409347ba0bca14c3aec85093534c2d58fd8"
+  },
+  {
+   "path": "tools/verify_numbers.py",
+   "bytes": 10882,
+   "sha256": "336f83eca157bd0b0251f6ca9e18a344f081c5be6d9a0666b0ca7acc12880faa"
+  }
+ ]
+}
