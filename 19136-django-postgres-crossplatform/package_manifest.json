@@ -295,7 +295,6 @@
       "license": "CC0-1.0"
     },
     {
-      {
       "path": "evidence/seed_numbers.json",
       "bytes": 3709,
       "sha256": "bf9eb411e45e721fc035ec2fdbc2ad340d4060761916ab6431e317cc44c331e0",
