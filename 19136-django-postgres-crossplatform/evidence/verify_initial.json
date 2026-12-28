@@ -161,7 +161,7 @@
       "name": "20 并发同单仅 1 成功",
       "passed": false,
       "ms": 62,
-      "detail": "20 并发同单: 201×0 409×0 其他=[(404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None)"
+      "detail": "20 并发同单: 201×0 409×0 其他=[(404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, None), (404, None, No"
     },
     {
       "id": "B02",
