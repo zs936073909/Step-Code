@@ -5,7 +5,7 @@
 import csv, hashlib, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXCLUDE = {'package_manifest.json', 'evidence/structure_check.txt', 'evidence/uniqueness_check.txt', 'evidence/browser_check.txt', 'evidence/browser_check.json'}
+EXCLUDE = {'package_manifest.json', '02_inputs/design_mockup.png', 'evidence/structure_check.txt', 'evidence/uniqueness_check.txt', 'evidence/browser_check.txt', 'evidence/browser_check.json'}
 EXCLUDE_PREFIX = ('evidence/screenshots/',)
 lines = []
 

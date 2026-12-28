@@ -32,7 +32,7 @@
   <text x="1285" y="152" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">R3 · 平衡型</text>
   <g>
     <rect class="card" x="72" y="168" width="306" height="88" rx="12"/><text x="88" y="192" class="t-mut">预计名义终值</text><text x="88" y="226" class="num">¥450,213.97</text><text x="88" y="246" class="t-mut">期末总资产（未扣通胀）</text>
-    <rect class="card" x="392" y="168" width="306" height="88" rx="12"/><text x="408" y="192" class="t-mut">通胀后实际购买力</text><text x="408" y="226" class="num num-t">¥369,393.46</text><text x="408" y="246" class="t-mut">按 2.0% 通胀折现</text>
+    <rect class="card" x="392" y="168" width="306" height="88" rx="12"/><text x="408" y="192" class="t-mut">通胀后实际购买力</text><text x="408" y="226" class="num num-t">¥369,332.26</text><text x="408" y="246" class="t-mut">按 2.0% 通胀折现</text>
     <rect class="card" x="712" y="168" width="306" height="88" rx="12"/><text x="728" y="192" class="t-mut">累计投入本金</text><text x="728" y="226" class="num" fill="#B07C10">¥340,000.00</text><text x="728" y="246" class="t-mut">初始本金 + 12×月定投×年数</text>
     <rect class="card" x="1032" y="168" width="328" height="88" rx="12"/><text x="1048" y="192" class="t-mut">参考年化净收益率</text><text x="1048" y="226" class="num">4.50%</text><text x="1048" y="246" class="t-mut">毛收益 6.00% − 管理费 1.50%</text>
   </g>
