@@ -99,18 +99,18 @@ def main():
                 "portfolio_return_pct": round(base + pert, 4),
             })
     with open(os.path.join(OUT, "market_scenarios.csv"), "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(scen_rows[0].keys()))
+        w = csv.DictWriter(f, fieldnames=list(scen_rows[0].keys()), lineterminator="\n")
         w.writeheader()
         w.writerows(scen_rows)
     # 资产类别说明表
     with open(os.path.join(OUT, "asset_classes.csv"), "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["asset_key", "asset_name", "benchmark_note"])
         for r in ASSET_CLASSES:
             w.writerow(list(r))
     # 费率档位表（合成示例）
     with open(os.path.join(OUT, "fee_tiers.csv"), "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["tier_code", "tier_name", "annual_mgmt_fee_pct", "description"])
         w.writerow(["LOW", "低费率指数组合", "0.2", "被动指数工具组合管理费假设 0.2%/年"])
         w.writerow(["STD", "主动管理组合", "1.5", "主动管理组合管理费假设 1.5%/年"])

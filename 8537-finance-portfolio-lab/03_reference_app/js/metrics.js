@@ -156,7 +156,7 @@
       if (pt.year === 0) continue;
       rows.push(['年度序列', `第 ${pt.year} 年`, `${pt.invested.toFixed(2)}|${pt.nominal.toFixed(2)}|${pt.real.toFixed(2)}`, '累计本金|名义终值|实际购买力（元）']);
     }
-    return '\ufeff' + rows.map(r => r.map(csvCell).join(',')).join('\r\n');
+    return '﻿' + rows.map(r => r.map(csvCell).join(',')).join('\r\n');
   }
 
   return {
