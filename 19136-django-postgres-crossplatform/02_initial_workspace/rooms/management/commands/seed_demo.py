@@ -59,7 +59,7 @@ class Command(BaseCommand):
 
         # 8 条历史预约（2026-12-27 的固定样本，不含任何真实客户信息）
         day = datetime(2026, 12, 27, 0, 0, tzinfo=TZ)
-        names = ["王同学", "李同学", "陈同学", "赵同学", "周同学", "吴同学", "郑同学", "吴同学", "郑同学", "冯同学"]
+        names = ["王同学", "李同学", "陈同学", "赵同学", "周同学", "吴同学", "郑同学", "冯同学"]
         for k in range(8):
             seat = seats[(k * 5) % len(seats)]
             start_h = min(max(seat.site.open_hour + 1 + (h(seed, k) % 3), seat.site.open_hour), seat.site.close_hour - 2)
