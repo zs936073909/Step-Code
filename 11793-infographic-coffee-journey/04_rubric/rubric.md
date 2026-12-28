@@ -24,5 +24,5 @@
 ## 参考证据
 - `evidence/browser_check.txt`：Chromium 真实运行 63 项断言（浏览器实测，环境版本见文件头）。
 - `evidence/verification_results.json`：40 项定量核对（Python 独立复算 vs 页面纯函数层）。
-- `evidence/structure_check.txt`、`evidence/uniqueness_check.txt`、`evidence/source_traceability.csv`、`evidence/exported_frame_t4000.svg`（t=4000ms 导出矢量帧）。
+- `evidence/structure_check.txt`、`evidence/uniqueness_check.txt`、`evidence/source_traceability.csv`、`evidence/export_diff.txt`（导出保真核对；t=4000ms 导出矢量帧由 `browser_check.mjs` 重拍）。
 - 6 张 1080×1920 实拍截图（01_overview / 02_interaction_filter / 03_detail_view / 04_param_change / 05_edge_case / 06_export_result）由 `node tools/browser_check.mjs` 一键重拍并写入 `evidence/screenshots/`。
