@@ -1,0 +1,107 @@
+{
+  "seed": 20261227,
+  "all_match": true,
+  "checks": {
+    "sites": {
+      "actual": "3",
+      "expected": "3",
+      "ok": true
+    },
+    "seats": {
+      "actual": "36",
+      "expected": "36",
+      "ok": true
+    },
+    "seats_match_formula": {
+      "actual": "True",
+      "expected": "True",
+      "ok": true
+    },
+    "reservations": {
+      "actual": "8",
+      "expected": "8",
+      "ok": true
+    },
+    "refs": {
+      "actual": "['R-SEED0000', 'R-SEED0001', 'R-SEED0002', 'R-SEED0003', 'R-SEED0004', 'R-SEED0005', 'R-SEED0006', 'R-SEED0007']",
+      "expected": "['R-SEED0000', 'R-SEED0001', 'R-SEED0002', 'R-SEED0003', 'R-SEED0004', 'R-SEED0005', 'R-SEED0006', 'R-SEED0007']",
+      "ok": true
+    },
+    "slots_match_formula": {
+      "actual": "[('SH-01/B-01', '2026-12-27 10:00', 1), ('SH-01/A-06', '2026-12-27 10:00', 2), ('SH-01/C-11', '2026-12-27 11:00', 1), ('HZ-01/B-04', '2026-12-27 12:00', 2), ('HZ-01/A-09', '2026-12-27 12:00', 1), ('SZ-01/C-02', '2026-12-27 03:00', 2), ('SZ-01/B-07', '2026-12-27 03:00', 1), ('SZ-01/A-12', '2026-12-27 01:00', 2)]",
+      "expected": "[('SH-01/B-01', '2026-12-27 10:00', 1), ('SH-01/A-06', '2026-12-27 10:00', 2), ('SH-01/C-11', '2026-12-27 11:00', 1), ('HZ-01/B-04', '2026-12-27 12:00', 2), ('HZ-01/A-09', '2026-12-27 12:00', 1), ('SZ-01/C-02', '2026-12-27 03:00', 2), ('SZ-01/B-07', '2026-12-27 03:00', 1), ('SZ-01/A-12', '2026-12-27 01:00', 2)]",
+      "ok": true
+    },
+    "status_mix": {
+      "actual": "[('R-SEED0000', 'booked'), ('R-SEED0001', 'booked'), ('R-SEED0002', 'cancelled'), ('R-SEED0003', 'booked'), ('R-SEED0004', 'booked'), ('R-SEED0005', 'booked'), ('R-SEED0006', 'cancelled'), ('R-SEED0007', 'booked')]",
+      "expected": "[('R-SEED0000', 'booked'), ('R-SEED0001', 'booked'), ('R-SEED0002', 'cancelled'), ('R-SEED0003', 'booked'), ('R-SEED0004', 'booked'), ('R-SEED0005', 'booked'), ('R-SEED0006', 'cancelled'), ('R-SEED0007', 'booked')]",
+      "ok": true
+    },
+    "names_phones": {
+      "actual": "[('王同学', '13800000000'), ('李同学', '13800000001'), ('陈同学', '13800000002'), ('赵同学', '13800000003'), ('周同学', '13800000004'), ('吴同学', '13800000005'), ('郑同学', '13800000006'), ('冯同学', '13800000007')]",
+      "expected": "[('王同学', '13800000000'), ('李同学', '13800000001'), ('陈同学', '13800000002'), ('赵同学', '13800000003'), ('周同学', '13800000004'), ('吴同学', '13800000005'), ('郑同学', '13800000006'), ('冯同学', '13800000007')]",
+      "ok": true
+    },
+    "sources_all_pc": {
+      "actual": "['pc']",
+      "expected": "['pc']",
+      "ok": true
+    },
+    "sum_hourly_price_cents": {
+      "actual": "57600",
+      "expected": "57600",
+      "ok": true
+    },
+    "zone_counts": {
+      "actual": "True",
+      "expected": "True",
+      "ok": true
+    },
+    "same_day_2026_12_27": {
+      "actual": "8",
+      "expected": "8",
+      "ok": true
+    }
+  },
+  "numbers": {
+    "sites": 3,
+    "seats": 36,
+    "seats_per_site": 12,
+    "reservations": 8,
+    "booked": 6,
+    "cancelled": 2,
+    "zones": {
+      "discussion": {
+        "seats": 12,
+        "sum_cents": 15600,
+        "with_power": 6
+      },
+      "quiet": {
+        "seats": 12,
+        "sum_cents": 19200,
+        "with_power": 6
+      },
+      "window": {
+        "seats": 12,
+        "sum_cents": 22800,
+        "with_power": 6
+      }
+    },
+    "sites_breakdown": {
+      "HZ-01": {
+        "seats": 12,
+        "sum_cents": 19200
+      },
+      "SH-01": {
+        "seats": 12,
+        "sum_cents": 18000
+      },
+      "SZ-01": {
+        "seats": 12,
+        "sum_cents": 20400
+      }
+    },
+    "sum_hourly_price_cents": 57600,
+    "avg_price_yuan": 16.0
+  }
+}

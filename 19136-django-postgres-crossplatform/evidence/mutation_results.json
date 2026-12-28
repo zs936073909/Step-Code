@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-28T10:22:56Z",
+  "base_solution": "03_reference_solution_a",
+  "total_mutants": 3,
+  "caught": 3,
+  "all_caught": true,
+  "results": [
+    {
+      "id": "M1",
+      "title": "去掉并发防线（删除排他约束迁移，双写重叠不再被拦）",
+      "root_cause": "并发一致性：20 线程同单 / 12 线程交叠区间出现 >1 个 201，DB 行数 >1",
+      "patch": {
+        "edits": [],
+        "deletes": [
+          "rooms/migrations/0002_reservation_excl_resv_seat_booked_overlap.py"
+        ]
+      },
+      "expected_fail": [
+        "B01",
+        "B02"
+      ],
+      "actual_fail": [
+        "A18",
+        "B01",
+        "B02"
+      ],
+      "expected_hit": [
+        "B01",
+        "B02"
+      ],
+      "passed": 29,
+      "total": 32,
+      "verifier_exit": 1,
+      "caught": true,
+      "seconds": 3.4
+    },
+    {
+      "id": "M2",
+      "title": "H5 端契约漂移（默认 page_size 10→20；zone_label 静音区→安静区）",
+      "root_cause": "H5 分页默认值与字段映射：Mobile UA 首屏 20 条、zone_label 与约定不符",
+      "patch": {
+        "edits": [
+          "rooms/adapters.py",
+          "rooms/views.py"
+        ],
+        "deletes": []
+      },
+      "expected_fail": [
+        "A02",
+        "A03",
+        "A07"
+      ],
+      "actual_fail": [
+        "A02",
+        "A03",
+        "A04",
+        "A07"
+      ],
+      "expected_hit": [
+        "A02",
+        "A03",
+        "A07"
+      ],
+      "passed": 28,
+      "total": 32,
+      "verifier_exit": 1,
+      "caught": true,
+      "seconds": 3.4
+    },
+    {
+      "id": "M3",
+      "title": "小程序端时间与游标退化（ISO 输出改为 UTC Z；非法 cursor 静默返回首页）",
+      "root_cause": "小程序时区契约与游标健壮性：+08:00 偏移丢失、伪造游标被当成首页",
+      "patch": {
+        "edits": [
+          "rooms/adapters.py",
+          "rooms/adapters.py",
+          "rooms/adapters.py"
+        ],
+        "deletes": []
+      },
+      "expected_fail": [
+        "A10",
+        "A11",
+        "A12",
+        "D04"
+      ],
+      "actual_fail": [
+        "A10",
+        "A11",
+        "A12",
+        "C06",
+        "D04"
+      ],
+      "expected_hit": [
+        "A10",
+        "A11",
+        "A12",
+        "D04"
+      ],
+      "passed": 27,
+      "total": 32,
+      "verifier_exit": 1,
+      "caught": true,
+      "seconds": 3.4
+    }
+  ]
+}
