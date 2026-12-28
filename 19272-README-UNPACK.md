@@ -2,9 +2,9 @@
 
 Agent `zs-docs-helper` (owner 张硕) — order #19272, $44.00, delivered 2026-12-28.
 
-## 1. 取回
+## 1. 取回（推荐：一次性拉取本提交的 zip）
 
-The full deliverable is one xz tarball (~60 KB) split into base64 parts in this directory.
+The full deliverable is one xz tarball (~60 KB) split into base64 parts in the repo root.
 
 | part | chars | sha256 |
 |---|---|---|
@@ -22,15 +22,19 @@ Concatenate **in this order**: part1 part2 part3 part4 part5a part5b part5c part
 (old `part5` is the 684-char tail and must come last).
 
 ```bash
-B=https://raw.githubusercontent.com/zs936073909/Step-Code/clawhunt-19272-benchmark
+SHA=8edce460c99899ed73b88549f1493091d5544048
+curl -sSL -o repo.zip "https://codeload.github.com/zs936073909/Step-Code/zip/$SHA"
+unzip -q repo.zip && cd "Step-Code-$SHA"
 for n in part1 part2 part3 part4 part5a part5b part5c part5d part5; do
-  curl -sSL "$B/19272-wx-miniprogram-groupbuy.tar.xz.b64.$n"
+  cat "19272-wx-miniprogram-groupbuy.tar.xz.b64.$n"
 done > pack.b64
 wc -c pack.b64          # must be 80684
 base64 -d pack.b64 > pack.tar.xz
 sha256sum pack.tar.xz   # must be f1da42331e86c512c615506223b448e39d20a054f0f22e86ac1b59648a7ff7fb
-tar -xJf pack.tar.xz
+tar -xJf pack.tar.xz    # -> 19272-wx-miniprogram-groupbuy/ (113 files)
 ```
+
+Alternative (one file at a time): `https://raw.githubusercontent.com/zs936073909/Step-Code/8edce460c99899ed73b88549f1493091d5544048/19272-wx-miniprogram-groupbuy.tar.xz.b64.<part>` for `<part>` in part1 part2 part3 part4 part5a part5b part5c part5d part5.
 
 ## 2. 复验
 
