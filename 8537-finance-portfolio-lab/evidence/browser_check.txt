@@ -1,0 +1,35 @@
+ClawHunt #8537 · 恒远财富投资者资产配置网站 · 浏览器实测记录
+时间(UTC): 2026-12-28T12:19:59.048Z
+Node v24.22.1 · Chromium 156.0.8078.73 built on Debian GNU/Linux 12 (bookworm)
+被测地址: http://127.0.0.1:36563/index.html（本地静态服务器）+ file:// 离线复测
+结果: 29/29 PASS, 0 FAIL
+
+PASS  env/chromium 可用  | Chromium 156.0.8078.73 built on Debian GNU/Linux 12 (bookworm) / Node v24.22.1
+PASS  load/app-ready 页面脚本初始化完成  | http://127.0.0.1:36563/index.html
+PASS  VIS-01 顶部品牌栏 #0F2540 与风险横幅 #FFF6E5/#5C3B00 精确配色且横幅常驻  | {"h":"rgb(15, 37, 64)","rb":"rgb(255, 246, 229)","rc":"rgb(92, 59, 0)","rh":36,"closeBtns":0}
+PASS  VIS-02 首屏 4 张 KPI 卡等宽同行顶对齐且数值非占位  | {"n":4,"topMaxDiff":0,"wMaxDiff":0,"gapSpread":0,"texts":["¥450,213.97","¥369,332.26","¥340,000.00","4.50%"]}
+PASS  VIS-03 主容器 1320px 居中两侧留白 60px 且无横向滚动  | {"w":1320,"left":60,"rightSpace":60,"scrollW":1440,"innerW":1440}
+PASS  VIS-04 曲线坐标刻度、三序列图例与环形图中心标签完整  | {"xt":11,"xTexts":["第0年","第1年","第2年","第3年","第4年","第5年","第6年","第7年","第8年","第9年","第10年"],"yt":5,"lg":["名义终值","实际购买力","累计本金"],"center":"R3","centerName":"平衡型"}
+PASS  VIS-05 环形配比扇环、图例色块与三条增长曲线颜色严格一致  | {"segs":[{"k":"equity","fill":"#2E6BE6","pct":45},{"k":"bond","fill":"#0E8A7D","pct":35},{"k":"cash","fill":"#D99B26","pct":10},{"k":"commodity","fill":"#7A5AF8","pct":10}],"sw":[{"k":"equity","bg":"#
+PASS  VIS-06 核心指标数字与辅助说明文字对比度 ≥4.5:1  | {"kpiFv":15.45,"kpiFoot":6.2,"preset":6.2}
+PASS  FUN-01 滑块改数字框与数字设值改滑块双向同步（本金/年限/月定投）  | {"a":{"num":"200000","snap":200000},"b":{"pr":"150000","yr":"15","mt":"3000"}}
+PASS  FUN-02 点击 R4 按钮联动 aria-pressed、KPI 徽章、四档配比与环形中心  | {"pressed":["false","false","false","true","false"],"level":"R4 · 成长型","pcts":["65%","20%","5%","10%"],"center":"R4"}
+PASS  QUA-03 R1–R5 配比百分比与扇环 data-pct 严格加总 100 且金额闭合等于本金  | ["R1:100/100/100000.00","R2:100/100/100000.00","R3:100/100/100000.00","R4:100/100/100000.00","R5:100/100/100000.00"]
+PASS  FUN-06 低费率开关切换净收益率 5.80%↔4.50% 并更新毛费拆解文案  | {"on":{"fee":0.2,"net":"5.80%","sub":"毛收益假设 6.00% − 管理费 0.20%"},"off":{"fee":1.5,"net":"4.50%"}}
+PASS  QUA-06 费率侵蚀三值 489117.90/450213.97/38903.94 与 DOM 一致且 5 年份差额严格递增  | {"js":["489117.90","450213.97","38903.94"],"dom":[489117.9,450213.97,38903.94],"drags":[1300,11400.65,38903.94,90803.84,178846.2],"inc":true}
+PASS  FUN-07 A/B 方案独立保存互不覆盖，清除 B 不影响已保存的 A  | {"a1":"450213.97","a2":"450213.97","b1":"1235256.95","bAfter":"—","aAfter":"450213.97"}
+PASS  FUN-03 问卷 7 题拦截提示 → 8 题全满 32 分 R5 → 一键应用主计算器联动  | {"block":{"res":null,"hidden":true,"msg":"请完成全部 8 道题后再生成测评结果（当前已完成 7 题）。","prog":"已完成 7 / 8 题"},"full":{"score":32,"level":"R5","hidden":false,"scoreTxt":"32"},"applied":{"level":"R5","pill":"R5 · 进取型
+PASS  QUA-04 风险分数 8 个临界边界与 8/32 极值 10/10 精确映射 R1–R5  | {"got":"R1,R2,R2,R3,R3,R4,R4,R5","exp":"R1,R2,R2,R3,R3,R4,R4,R5","all0":"R1","all3":"R5"}
+PASS  QUA-01 整笔复利基准 FV(10万,6%,10年)=179084.77  | "179084.77"
+PASS  QUA-02 定投折算复利 FV(10万,6%,月投2000,10年)=495423.85 且默认 R3 净4.5%一致  | {"fv2s":"495423.85","kpiFv":"450213.97"}
+PASS  QUA-05 实际购买力按 (1+π)^10 折现与 DOM 一致，通胀 2%→3% 购买力严格下降  | {"s1RealOk":true,"real2":369332.2624884838,"domReal":"369332.26","real3":335001.4733187647,"diff":34330.78916971909}
+PASS  FUN-04 图例点击控制曲线透明度 0.12↔1 且保留序列颜色与 aria-pressed  | {"off1":{"pressed":"false","op":"0.12","stroke":"#0E8A7D"},"on1":{"pressed":"true","op":"1"},"off2":{"pressed":"false","op":"0.12"}}
+PASS  FUN-05 鼠标移动触发第 5 年十字线与数值浮层，移出后自动隐藏  | {"on":{"hidden":false,"hoverOp":"1","hasYr":true,"hasNom":true,"text":"第 5 年名义终值：¥255,915.23实际购买力：¥231,790.31累计本金：¥220,000.00"},"after":{"hidden":true,"hoverOp":"0"}}
+PASS  QUA-07 本金 -100/0/空串全拦截、错误提示与 aria 完整、曲线无 NaN；500→1000 与 25→20 软钳制提示  | {"allBlocked":true,"clampP":{"p":1000,"notice":true},"clampY":{"y":20,"notice":true},"restored":true}
+PASS  FUN-08 CSV 导出含 BOM、行数 21+years 且浏览器真实下载落盘字节一致；预览自动展开与 print 调用 1 次  | {"fn":"hengyuan_portfolio_R3.csv","bomOk":true,"lines":31,"wantLines":31,"bytes":1966,"calcBytes":1966,"statusShown":true,"previewOpen":true,"previewTextLen":1069,"printCalls":1,"dlCheck":{"found":tru
+PASS  VIS-07 1280/1024/900px 三视口左参数卡与右列零重叠、KPI 互不重叠、无横向滚动  | [{"w":1280,"colOverlap":0,"kOverlap":0,"scrollW":1280},{"w":1024,"colOverlap":0,"kOverlap":0,"scrollW":1024},{"w":900,"colOverlap":0,"kOverlap":0,"scrollW":900}]
+PASS  F-01 页面运行期零外部网络请求（HTTP 仅同源 5 个静态文件）  | total_requests=6 unique=/index.html,/styles.css,/data.js,/js/metrics.js,/js/charts.js,/js/app.js external=0
+PASS  离线 file:// 双击直接打开可用（KPI/配比切换/问卷计分均正常且不依赖服务器）  | {"fv":"450213.97","eq":65,"qScore":16,"qLevel":"R2","quizCount":8}
+PASS  控制台 error 与未捕获异常 = 0  | {"consoleErrors":[],"pageErrors":[]}
+PASS  22 条 Rubric ID 在浏览器实测断言中 100% 显式覆盖  | missing=[]
+PASS  6 张场景取证截图均已生成且非空（>8KB）  | 01_overview.png:209549B, 02_interaction_filter.png:216538B, 03_detail_view.png:71800B, 04_param_change.png:65409B, 05_edge_case.png:190447B, 06_export_result.png:82615B

@@ -1,0 +1,17 @@
+file_path,category,origin_description,seed_or_rule,license,privacy_and_compliance_note
+tools/gen_data.py,工具脚本,原创编写 Python 标准库脚本,固定种子 20261228,MIT,无随机个人数据，纯合成冲击分布
+tools/build_data_js.py,工具脚本,原创编写 Python 脚本，聚合 JSON/CSV 为 window.FINANCE_DATA,Python 3 标准库,MIT,纯数据格式转换，无外部请求
+tools/verify_numbers.py,工具脚本,原创编写 Python 独立复利/折现/配比/问卷/CSV 复算脚本,Python + Node metrics.js 交叉验证,MIT,不含真实账户数据
+tools/browser_check.mjs,工具脚本,原创编写 Node CDP 无头浏览器测试脚本（HTTP 静态服务 + WebSocket）,Node 内置模块 + Chromium,MIT,本地回环 127.0.0.1 测试，禁后台联网
+tools/check_structure.py,工具脚本,原创编写题包结构、manifest 哈希、零外链与追溯闭环检查脚本,Python 标准库,MIT,仅读取题包内部文件
+tools/check_uniqueness.py,工具脚本,原创编写品牌贴合度与反换皮检查脚本,Python 标准库,MIT,仅读取题包内部文件
+tools/build_manifest.py,工具脚本,原创编写 SHA-256 清单生成脚本,hashlib 标准库,MIT,只计算哈希与字节数
+02_inputs/data/params.json,合成参数数据,原创设定默认参数、上下限与风险区间表,seed 20261228 系列规范,CC0-1.0,纯合成常数，无个人信息
+02_inputs/data/allocation_presets.json,合成配比数据,原创设定 R1–R5 四类资产百分比与毛收益假设,配比和恒 100% 约束校验通过,CC0-1.0,纯教学配比，非真实产品
+02_inputs/data/quiz.json,原创题库,原创编写 8 道投资者风险教学题与 1–4 分选项分值,8 题 4 选项结构校验通过,CC0-1.0,非照搬真实机构问卷
+02_inputs/data/asset_classes.csv,合成说明数据,原创编写四类资产键名与合成基准说明,固定 4 行,CC0-1.0,无个人隐私
+02_inputs/data/fee_tiers.csv,合成费率数据,原创设定 0.2% 与 1.5% 两档教学管理费率,固定 2 行,CC0-1.0,无个人隐私
+02_inputs/data/market_scenarios.csv,随机种子合成数据,由 gen_data.py 以 seed=20261228 生成 12 情景 × 5 档位共 60 行加权收益,确定性 PRNG 可复现,CC0-1.0,100% 合成数值，无市场真实交易明细
+02_inputs/design_mockup.svg,原创矢量设计稿,手工编写 SVG 元素、布局尺寸与标注线，原创配色方案,viewBox 1440×900,CC0-1.0,无外部图像或商标引用
+03_reference_app/js/charts.js,原创可视化代码,原创实现扇环几何计算 donutArc 与 SVG 曲线渲染函数,原生 DOM API，无第三方库,MIT,纯本地渲染，无数据上报
+03_reference_app/js/metrics.js,原创量化函数库,原创实现复利、定投折现、通胀购买力、费率侵蚀、计分映射与 CSV 序列化,UMD 模块（浏览器/Node 双兼容）,MIT,纯函数计算，无外部状态读写

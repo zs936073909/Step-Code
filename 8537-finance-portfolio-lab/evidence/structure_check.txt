@@ -1,0 +1,8 @@
+== 8537-finance-portfolio-lab structure check ==
+python=3.11.2 root=/tmp/b8537/pkg/8537-finance-portfolio-lab
+[1/5] 目录与关键文件完整（9 目录 + 34 文件 + 6 张有效截图）: OK
+[2/5] package_manifest.json SHA-256 校验（33 个文件参与哈希登记，排除自引用与运行报告）: OK
+[3/5] 零外链与本地引用完整性（5 个本地 src/href 引用，零 fetch/CDN）: OK
+[4/5] rubric.csv 结构（表头 6 列 / 22 行 / 视觉 7·功能 8·定量 7 / id 唯一 / 字段非空）: OK | rows=22 counts={'视觉': 7, '功能': 8, '定量': 7}
+[5/5] 需求追溯闭环与量化自检报告（F-01~F-18 齐、rubric 22 条全部被引用、58 项复算全过）: OK
+STRUCTURE OK: 5/5 CHECKS PASSED

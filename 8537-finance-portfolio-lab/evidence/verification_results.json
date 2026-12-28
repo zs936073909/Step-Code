@@ -1,0 +1,483 @@
+{
+  "generated_at": "2026-12-28T12:10:00Z",
+  "order_id": "8537",
+  "brand": "恒远财富实验室（虚构教学演示品牌）",
+  "seed": 20261228,
+  "summary": {
+    "total": 58,
+    "passed": 58,
+    "failed": 0
+  },
+  "formula_spec": {
+    "nominal_fv": "FV = P*(1+r)^t + (PMT*12)*[((1+r)^t - 1)/r]（|r|<1e-12 时年金项退化为 PMT*12*t）",
+    "real_purchasing_power": "Real(t) = Nominal(t) / (1 + pi)^t",
+    "net_return": "r_net = r_gross - fee_pct",
+    "fee_drag": "Drag = FV(gross - 0.2%) - FV(gross - 1.5%)"
+  },
+  "checks": [
+    {
+      "id": "C01",
+      "name": "R1 源数据四类资产配比加总=100%",
+      "python": 100,
+      "javascript": 100,
+      "pass": true,
+      "tolerance": "精确相等（容差 0）"
+    },
+    {
+      "id": "C02",
+      "name": "R2 源数据四类资产配比加总=100%",
+      "python": 100,
+      "javascript": 100,
+      "pass": true,
+      "tolerance": "精确相等（容差 0）"
+    },
+    {
+      "id": "C03",
+      "name": "R3 源数据四类资产配比加总=100%",
+      "python": 100,
+      "javascript": 100,
+      "pass": true,
+      "tolerance": "精确相等（容差 0）"
+    },
+    {
+      "id": "C04",
+      "name": "R4 源数据四类资产配比加总=100%",
+      "python": 100,
+      "javascript": 100,
+      "pass": true,
+      "tolerance": "精确相等（容差 0）"
+    },
+    {
+      "id": "C05",
+      "name": "R5 源数据四类资产配比加总=100%",
+      "python": 100,
+      "javascript": 100,
+      "pass": true,
+      "tolerance": "精确相等（容差 0）"
+    },
+    {
+      "id": "C06",
+      "name": "R1 metrics.allocationFor 四类字段非负且加总=100%",
+      "python": 100,
+      "javascript": 100,
+      "pass": true,
+      "tolerance": "精确相等且与源数据逐项一致"
+    },
+    {
+      "id": "C07",
+      "name": "R2 metrics.allocationFor 四类字段非负且加总=100%",
+      "python": 100,
+      "javascript": 100,
+      "pass": true,
+      "tolerance": "精确相等且与源数据逐项一致"
+    },
+    {
+      "id": "C08",
+      "name": "R3 metrics.allocationFor 四类字段非负且加总=100%",
+      "python": 100,
+      "javascript": 100,
+      "pass": true,
+      "tolerance": "精确相等且与源数据逐项一致"
+    },
+    {
+      "id": "C09",
+      "name": "R4 metrics.allocationFor 四类字段非负且加总=100%",
+      "python": 100,
+      "javascript": 100,
+      "pass": true,
+      "tolerance": "精确相等且与源数据逐项一致"
+    },
+    {
+      "id": "C10",
+      "name": "R5 metrics.allocationFor 四类字段非负且加总=100%",
+      "python": 100,
+      "javascript": 100,
+      "pass": true,
+      "tolerance": "精确相等且与源数据逐项一致"
+    },
+    {
+      "id": "C11",
+      "name": "整笔复利 FV(10万,6%,10年,不定投)=179084.77",
+      "python": 179084.77,
+      "javascript": 179084.77,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元（两位小数精确相等）"
+    },
+    {
+      "id": "C12",
+      "name": "整笔复利 FV(10万,6%,20年,不定投)=320713.55",
+      "python": 320713.55,
+      "javascript": 320713.55,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C13",
+      "name": "本金+年定投复利 FV(10万,6%,10年,月投2000)=495423.85",
+      "python": 495423.85,
+      "javascript": 495423.85,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C14",
+      "name": "默认 R3 第 1 年名义终值 Python 复算 vs buildSeries",
+      "python": 128500.0,
+      "javascript": 128500.0,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C15",
+      "name": "默认 R3 第 1 年实际购买力 Python 复算 vs buildSeries",
+      "python": 125980.39,
+      "javascript": 125980.39,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C16",
+      "name": "默认 R3 第 1 年累计投入本金 Python 复算 vs buildSeries",
+      "python": 124000,
+      "javascript": 124000,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C17",
+      "name": "默认 R3 第 2 年名义终值 Python 复算 vs buildSeries",
+      "python": 158282.5,
+      "javascript": 158282.5,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C18",
+      "name": "默认 R3 第 2 年实际购买力 Python 复算 vs buildSeries",
+      "python": 152136.2,
+      "javascript": 152136.2,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C19",
+      "name": "默认 R3 第 2 年累计投入本金 Python 复算 vs buildSeries",
+      "python": 148000,
+      "javascript": 148000,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C20",
+      "name": "默认 R3 第 5 年名义终值 Python 复算 vs buildSeries",
+      "python": 255915.23,
+      "javascript": 255915.23,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C21",
+      "name": "默认 R3 第 5 年实际购买力 Python 复算 vs buildSeries",
+      "python": 231790.31,
+      "javascript": 231790.31,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C22",
+      "name": "默认 R3 第 5 年累计投入本金 Python 复算 vs buildSeries",
+      "python": 220000,
+      "javascript": 220000,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C23",
+      "name": "默认 R3 第 10 年名义终值 Python 复算 vs buildSeries",
+      "python": 450213.97,
+      "javascript": 450213.97,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C24",
+      "name": "默认 R3 第 10 年实际购买力 Python 复算 vs buildSeries",
+      "python": 369332.26,
+      "javascript": 369332.26,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C25",
+      "name": "默认 R3 第 10 年累计投入本金 Python 复算 vs buildSeries",
+      "python": 340000,
+      "javascript": 340000,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C26",
+      "name": "风险评分边界 12 分映射 R1",
+      "python": "R1",
+      "javascript": "R1",
+      "pass": true,
+      "tolerance": "字符串严格相等"
+    },
+    {
+      "id": "C27",
+      "name": "风险评分边界 13 分映射 R2",
+      "python": "R2",
+      "javascript": "R2",
+      "pass": true,
+      "tolerance": "字符串严格相等"
+    },
+    {
+      "id": "C28",
+      "name": "风险评分边界 17 分映射 R2",
+      "python": "R2",
+      "javascript": "R2",
+      "pass": true,
+      "tolerance": "字符串严格相等"
+    },
+    {
+      "id": "C29",
+      "name": "风险评分边界 18 分映射 R3",
+      "python": "R3",
+      "javascript": "R3",
+      "pass": true,
+      "tolerance": "字符串严格相等"
+    },
+    {
+      "id": "C30",
+      "name": "风险评分边界 22 分映射 R3",
+      "python": "R3",
+      "javascript": "R3",
+      "pass": true,
+      "tolerance": "字符串严格相等"
+    },
+    {
+      "id": "C31",
+      "name": "风险评分边界 23 分映射 R4",
+      "python": "R4",
+      "javascript": "R4",
+      "pass": true,
+      "tolerance": "字符串严格相等"
+    },
+    {
+      "id": "C32",
+      "name": "风险评分边界 27 分映射 R4",
+      "python": "R4",
+      "javascript": "R4",
+      "pass": true,
+      "tolerance": "字符串严格相等"
+    },
+    {
+      "id": "C33",
+      "name": "风险评分边界 28 分映射 R5",
+      "python": "R5",
+      "javascript": "R5",
+      "pass": true,
+      "tolerance": "字符串严格相等"
+    },
+    {
+      "id": "C34",
+      "name": "8 题全选第 1 项 = 8 分 R1",
+      "python": "R1",
+      "javascript": "R1",
+      "pass": true,
+      "tolerance": "严格相等"
+    },
+    {
+      "id": "C35",
+      "name": "8 题全选第 4 项 = 32 分 R5",
+      "python": "R5",
+      "javascript": "R5",
+      "pass": true,
+      "tolerance": "严格相等"
+    },
+    {
+      "id": "C36",
+      "name": "仅答 7 题时不予评分（ok=false）",
+      "python": false,
+      "javascript": false,
+      "pass": true,
+      "tolerance": "严格布尔相等"
+    },
+    {
+      "id": "C37",
+      "name": "费率 0.2%（净 5.8%）终值独立复算",
+      "python": 489117.9,
+      "javascript": 489117.9,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C38",
+      "name": "费率 1.5%（净 4.5%）终值独立复算",
+      "python": 450213.97,
+      "javascript": 450213.97,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C39",
+      "name": "费率侵蚀差额 = 38903.94 元且占低费率终值约 7.95%",
+      "python": 38903.94,
+      "javascript": 38903.94,
+      "pass": true,
+      "tolerance": "绝对差 < 0.01 元"
+    },
+    {
+      "id": "C40",
+      "name": "低费率终值严格高于标准费率终值（drag>0 且 drag_pct>0）",
+      "python": true,
+      "javascript": true,
+      "pass": true,
+      "tolerance": "布尔严格相等"
+    },
+    {
+      "id": "C41",
+      "name": "第 1 年费率差额为正且随年限单调扩大（1300.0 > 0.0）",
+      "python": true,
+      "javascript": true,
+      "pass": true,
+      "tolerance": "严格大于"
+    },
+    {
+      "id": "C42",
+      "name": "第 5 年费率差额为正且随年限单调扩大（11400.65 > 1300.0）",
+      "python": true,
+      "javascript": true,
+      "pass": true,
+      "tolerance": "严格大于"
+    },
+    {
+      "id": "C43",
+      "name": "第 15 年费率差额为正且随年限单调扩大（90803.84 > 11400.65）",
+      "python": true,
+      "javascript": true,
+      "pass": true,
+      "tolerance": "严格大于"
+    },
+    {
+      "id": "C44",
+      "name": "第 20 年费率差额为正且随年限单调扩大（178846.2 > 90803.84）",
+      "python": true,
+      "javascript": true,
+      "pass": true,
+      "tolerance": "严格大于"
+    },
+    {
+      "id": "C45",
+      "name": "非法输入保护：本金=-100 拦截（ok=false）",
+      "python": false,
+      "javascript": false,
+      "pass": true,
+      "tolerance": "严格布尔相等"
+    },
+    {
+      "id": "C46",
+      "name": "非法输入保护：本金=0 拦截（ok=false）",
+      "python": false,
+      "javascript": false,
+      "pass": true,
+      "tolerance": "严格布尔相等"
+    },
+    {
+      "id": "C47",
+      "name": "非法输入保护：本金空串拦截（ok=false）",
+      "python": false,
+      "javascript": false,
+      "pass": true,
+      "tolerance": "严格布尔相等"
+    },
+    {
+      "id": "C48",
+      "name": "非法输入保护：本金非数字拦截（ok=false）",
+      "python": false,
+      "javascript": false,
+      "pass": true,
+      "tolerance": "严格布尔相等"
+    },
+    {
+      "id": "C49",
+      "name": "非法输入保护：月定投=-5 拦截（ok=false）",
+      "python": false,
+      "javascript": false,
+      "pass": true,
+      "tolerance": "严格布尔相等"
+    },
+    {
+      "id": "C50",
+      "name": "非法输入保护：年限=0 拦截（ok=false）",
+      "python": false,
+      "javascript": false,
+      "pass": true,
+      "tolerance": "严格布尔相等"
+    },
+    {
+      "id": "C51",
+      "name": "越界输入钳制并给出提示：本金 500 钳制到 1000",
+      "python": 1000,
+      "javascript": 1000,
+      "pass": true,
+      "tolerance": "数值精确相等且 notices 非空"
+    },
+    {
+      "id": "C52",
+      "name": "越界输入钳制并给出提示：本金超上限钳制到 10000000",
+      "python": 10000000,
+      "javascript": 10000000,
+      "pass": true,
+      "tolerance": "数值精确相等且 notices 非空"
+    },
+    {
+      "id": "C53",
+      "name": "越界输入钳制并给出提示：年限 25 钳制到 20",
+      "python": 20,
+      "javascript": 20,
+      "pass": true,
+      "tolerance": "数值精确相等且 notices 非空"
+    },
+    {
+      "id": "C54",
+      "name": "越界输入钳制并给出提示：通胀 9% 钳制到 5%",
+      "python": 5,
+      "javascript": 5,
+      "pass": true,
+      "tolerance": "数值精确相等且 notices 非空"
+    },
+    {
+      "id": "C55",
+      "name": "CSV 以 UTF-8 BOM（\\uFEFF）开头（Excel 中文不乱码）",
+      "python": "\\ufeff",
+      "javascript": "\\ufeff",
+      "pass": true,
+      "tolerance": "首字符码点 0xFEFF"
+    },
+    {
+      "id": "C56",
+      "name": "CSV 行数 = 21 表头与汇总行 + 10 年度序列行 = 31 行",
+      "python": 31,
+      "javascript": 31,
+      "pass": true,
+      "tolerance": "整数精确相等"
+    },
+    {
+      "id": "C57",
+      "name": "CSV 含名义终值 450213.97 与费率差额 38903.94",
+      "python": true,
+      "javascript": true,
+      "pass": true,
+      "tolerance": "子串包含"
+    },
+    {
+      "id": "C58",
+      "name": "CSV 四类配比 45/35/10/10 行齐全",
+      "python": true,
+      "javascript": true,
+      "pass": true,
+      "tolerance": "逐行字段校验"
+    }
+  ]
+}
