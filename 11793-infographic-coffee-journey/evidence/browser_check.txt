@@ -1,0 +1,69 @@
+ClawHunt #11793 · 浏览器实测记录
+时间(UTC): 2026-12-28T08:19:57.687Z
+Node v24.22.1 · Chromium 156.0.8078.73 built on Debian GNU/Linux 12 (bookworm)
+被测地址: http://127.0.0.1:43967/index.html（本地静态服务器，docs 03_reference_app/）+ file:// 离线复测
+结果: 63/63 PASS, 0 FAIL
+
+PASS  env/chromium  | Chromium 156.0.8078.73 built on Debian GNU/Linux 12 (bookworm) / Node v24.22.1
+PASS  load/app-ready  | http://127.0.0.1:43967/index.html
+PASS  F-02 总种植面积 125000 亩 → 12.5 万亩  | {"sumArea":125000,"M01":"12.5"}
+PASS  F-03 总年产量 18000 吨 = 月度合计 → 1.8 万吨  | {"sumYield":18000,"monthly":18000}
+PASS  F-04 亩均产量 144.0 kg/亩  | 144
+PASS  F-05 周期 45 天 & 累计端点 [2,18,32,41,45]  | [2,18,32,41,45]
+PASS  F-06 损耗 16% → 熟豆 15120 吨  | 15120
+PASS  F-07 年杯量 840,000,000 → 8.4 亿杯  | 840000000
+PASS  F-08 日均杯量 2301369.86 → 230.1 万杯/日  | 2301369.86
+PASS  F-09 加权均价 20.88 元 & 零售额 175.4 亿元  | {"wprice":20.88,"retail":17539200000}
+PASS  F-10 渠道占比合计 100 & 渠道杯量合计=年杯量  | 26880,23520,15120,11760,6720
+PASS  F-11 画布 1080×1920 & 矢量纯度（无 img/image/background-image/外链）  | {"vb":"0 0 1080 1920","imgs":0,"svgImages":0,"foreign":0,"bgs":0,"hrefs":[],"sections":["hero","metrics","origin","chain","channels","footer"],"segs":5,"rows":["C1","C2","C3","C4",
+PASS  F-13 三分区+ 必备分区 (hero/metrics/origin/chain/channels/footer)  | hero,metrics,origin,chain,channels,footer
+PASS  F-16 5 个环形段 + 5 个图例行可聚焦 (tabindex=0)  | segs=5 tabbable=5
+PASS  F-16 图例百分比标注合计 = 100.0%  | 32+28+18+14+8
+PASS  F-14 t=0 路径隐藏：dashoffset = L（山形/路线）  | mountain L=1406.5 dash=1406.458 · route L=918.2 dash=918.15
+PASS  F-15 t=0 数字全为 0 占位；F-16 环形扫角合计 0°  | {"M01":"0.0","M02":"0.0","M04":"0","M05":"0","M03":"0.0","M06":"0.0","M07":"0.0","M08":"0.0","M09":"0.00"} sum=0
+PASS  F-14 t=1500 山形 f=0.375 → dashoffset/L=0.625 (±1%)  | 0.6250
+PASS  F-14 t=1500 路线 f=0.125 → dashoffset/L=0.875 (±1%)  | 0.8750
+PASS  F-14 dasharray 等于实测路径长度 L  | dasharray=1406.46 L=1406.458251953125
+PASS  F-15 t=1500 M01=10.3（easeOutCubic 插值）  | 10.3
+PASS  F-15 t=2000 M02=1.7（过渡中）  | 1.7
+PASS  F-15 t=4000 9 个数字全部到位且严格等于目标  | {"M01":"12.5","M02":"1.8","M04":"45","M05":"16","M03":"144.0","M06":"8.4","M07":"230.1","M08":"175.4","M09":"20.88"}
+PASS  F-16 t=4000 分段扫角 [86.40, 52.92, 19.44, 3.78, 0]（C4 刚起步 60ms→0.075 进度，C5 未开始）(±0.1°)  | 86.4,52.92,19.44,3.78,0 sum=162.54
+PASS  F-10 t=4000 图例条宽随分段同步（C1=187.5, C3=42.19, C4=8.20, C5=0）  | 187.5,114.84,42.19,8.2,0
+PASS  F-18 进度条与读数联动：t=4000 → range=4000, 读数 4.00 s / 8.00 s  | 4000 / 4.00 s / 8.00 s
+PASS  F-16 t=8000 终态：各段扫角=占比×3.6，合计 360° (±0.1°)  | 115.2,100.8,64.8,50.4,28.8 sum=360.00
+PASS  F-14 t=8000 路径走完：dashoffset=0 且箭头/链路不透明  | m=0 r=0 arrow=1 chain=1
+PASS  F-25(视觉) 终帧图例条宽 C1..C5 = 250,218.75,140.63,109.38,62.5  | 250,218.75,140.63,109.38,62.5
+PASS  F-18 播放/暂停按钮切换状态与文案  | {"a":true,"l":"暂停","b":false,"l2":"播放"}
+PASS  F-18 倍速：2× 时剩余时间减半（t=0→4000ms；t=4000→2000ms），0.5× 时 8000ms  | {"playingAfterClick":true,"btnLabel":"暂停","remAt0x1":8000,"playingAfterPause":false,"btnLabel2":"播放","speed2":2,"remAt0x2":4000,"remAt4000x2":2000,"remAt4000x05
+PASS  F-18 实时播放：2× 下 700ms 实际推进 ≈1400ms（±250ms）  | delta=1400
+PASS  F-18 拖动进度条到 5000ms → 自动暂停并定位，读数 5.00 s / 8.00 s  | {"t":5000,"playing":false,"readout":"5.00 s / 8.00 s"}
+PASS  F-18 range 属性 min=0 max=8000 step=20  | {"min":"0","max":"8000","step":"20"}
+PASS  F-18 重播：回到 0 并开始播放  | {"t":0,"playing":true}
+PASS  F-18 暂停状态下 500ms 内画面完全静止（DOM 快照一致）  | {"same":true,"t":3000,"playing":false}
+PASS  F-17 悬停图例 C1 → 段高亮（描边 3px/激活标记）+ 其他段降透明 0.30 + 明细文本  | {"active":"C1","detail":"到店自提 · 占比 32.0% · 26880.0 万杯 · 均价 18.00 元/杯","seg1":{"op":"1","sw":"3","active":"true"},"seg2op":"0.30","rowClass":true}
+PASS  F-17 鼠标移出后恢复默认明细  | 悬停 / 点击 / 聚焦图例查看渠道明细（占比 · 杯量 ·
+PASS  F-17 点击 C2 固定高亮：明细=外卖配送 · 占比 28.0% · 23520.0 万杯 · 均价 24.00 元/杯  | 外卖配送 · 占比 28.0% · 23520.0 万杯 · 均价 24.00 元/杯
+PASS  F-17 键盘：Tab 聚焦图例行 → 高亮；Enter 固定（aria-pressed=true）；Esc 清除  | {"f":{"active":"C3","isFocus":true},"e":{"active":"C3","press":"true"},"esc":null}
+PASS  F-18 键盘：空格播放/暂停；→ +100ms；Home=0；End=8000；Esc 清除高亮  | {"a":{"playing":true},"b":{"playing":false},"r":1100,"h":0,"e":8000,"esc":null}
+PASS  版式：全部文本节点位于 1080×1920 画布内（getBBox 实测）  |  | 文本 x∈[73, 1015] 最低 y=1907
+PASS  版式：全部文本节点字面两两无重叠（em 盒纵向收缩 16% 后交集仍 >2px 判失败）  | 
+PASS  版式：9 个指标组均位于卡片/条带边界内  | [98,311,206,96]
+PASS  F-12 视口 375×812：无横向滚动 & 舞台等比居中（scale=0.3472）  | scrollW=375/375 stage=375.0×666.7 in 375×683
+PASS  F-12 视口 768×1024：无横向滚动 & 舞台等比居中（scale=0.4820）  | scrollW=768/768 stage=520.5×925.4 in 768×925
+PASS  F-12 视口 1280×720：无横向滚动 & 舞台等比居中（scale=0.3459）  | scrollW=1280/1280 stage=373.6×664.2 in 1280×664
+PASS  F-12 视口 1440×900：无横向滚动 & 舞台等比居中（scale=0.4397）  | scrollW=1440/1440 stage=474.9×844.2 in 1440×844
+PASS  F-12 视口 1920×1080：无横向滚动 & 舞台等比居中（scale=0.5334）  | scrollW=1920/1920 stage=576.1×1024.2 in 1920×1024
+PASS  F-18 空数组数据 → 显示「暂无数据」空态、不抛错、控制条禁用  | {"reason":"empty_arrays","disabled":true}
+PASS  F-18 负值/非法数据（area_mu=-5）→ 空态 invalid_numbers；null → 空态  | {"r2":"invalid_numbers"}
+PASS  F-18 resetData() 恢复原数据集并重新渲染终帧  | {"segs":5,"emptyGone":true,"m01":"12.5","disabled":false}
+PASS  F-18 数据热替换：setData 改 roast_loss_pct=20 → M05=20、年杯量 8.0 亿、日均 219.2 万杯/日、零售额 167.0 亿元、均价 20.88 不变  | {"r":{"ok":true},"m":{"M01":"12.5","M02":"1.8","M03":"144.0","M04":"45","M05":"20","M06":"8.0","M07":"219.2","M08":"167.0","M09":"20.88"},"c":["8.0"],"leg":["25600.0 万杯","22400.0 万
+PASS  F-18 resetData() 还原：M05=16、M06=8.4、M07=230.1、M08=175.4  | {"m05":"16","m06":"8.4","m07":"230.1","m08":"175.4"}
+PASS  F-18 导出 SVG：可被 XML 解析、含内联样式与 6 分区、无 tabindex、保留当前帧 t=4000 的数值与扫角  | {"len":18811,"parseErr":null,"root":"svg","vb":"0 0 1080 1920","hasStyle":true,"sections":6,"tabindex":0,"nums":"12.5,1.8,45,16,144.0,8.4,230.1,175.4,20.88","sweeps":"86.40,52.92,1
+PASS  F-18 导出 PNG：canvas 输出 data:image/png;base64（1080×1920）  | png dataURL len=1429470 err=null
+PASS  截图取证：1080×1920 关键帧 5 张 + UI 2 张已写入  | 04_param_change.png, 05_edge_case.png, frame_t0_initial.png, frame_t1500_paths_growing.png, frame_t4000_mid.png, frame_t8000_channel_C2_active.png, frame_t8000_final.png, ui_deskto
+PASS  截图取证：01_overview / 02_interaction_filter / 03_detail_view / 04_param_change / 05_edge_case 已写入  | 01_overview.png, 02_interaction_filter.png, 03_detail_view.png, 04_param_change.png, 05_edge_case.png, frame_t0_initial.png, frame_t1500_paths_growing.png, frame_t4000_mid.png, fra
+PASS  导出 PNG 实际像素 1080×1920（IHDR）  | 1080×1920, 1072086 bytes
+PASS  F-01 页面运行期零外部网络请求（仅同源静态文件）  | requests=8: /index.html /styles.css /data.js /js/metrics.js /js/timeline.js /js/charts.js /js/app.js data:image/svg+xml;charset=utf-8,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%
+PASS  F-01 控制台 error / 未捕获异常 = 0  | {"consoleErrors":[],"pageErrors":[]}
+PASS  F-01 file:// 直接打开也可运行（data.js 内嵌，无 fetch）  | {"segs":5,"m01":"12.5","sum":360}
+PASS  F-18 导出 SVG 独立打开（file:// 单独加载，不依赖 app.js）：数值/扫角与 t=4000 帧一致且字体样式生效  | {"root":"svg","vb":"0 0 1080 1920","nums":"12.5,1.8,45,16,144.0,8.4,230.1,175.4,20.88","sweeps":"86.40,52.92,19.44,3.78,0.00","bg":"\"Noto Sans CJK SC\", \"Noto Sans SC\", \"Sou
