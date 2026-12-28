@@ -1,0 +1,43 @@
+/* 拾光自习室 · 移动 H5 响应式样式（手机单列 / 平板两列 / 桌面三列；触控目标 ≥ 44px） */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; max-width: 100%; overflow-x: hidden; }
+.h5-body { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; background: #f7f4ee; color: #2b2a26; padding: 0 12px 32px; }
+.h5-header { padding: 16px 4px 8px; }
+.h5-header h1 { margin: 0; font-size: 22px; letter-spacing: 1px; }
+.h5-sub { margin: 4px 0 0; font-size: 13px; color: #8a6d3b; }
+.h5-tabs { display: flex; gap: 8px; flex-wrap: wrap; padding: 8px 0; }
+.btn { min-height: 44px; min-width: 44px; padding: 0 16px; border: 1px solid #c9a227; background: #fff; color: #2b2a26; border-radius: 8px; font-size: 15px; cursor: pointer; }
+.btn:active { background: #f3e6c4; }
+.seat-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 8px; }
+.seat-tile { background: #fff; border: 1px solid #e2d9c3; border-radius: 10px; padding: 12px; width: 100%; min-width: 0; }
+.seat-tile h2 { margin: 0 0 4px; font-size: 16px; }
+.seat-tile p { margin: 0 0 8px; font-size: 13px; color: #666; }
+.seat-tile__state { display: block; font-size: 12px; color: #9c6b00; margin-bottom: 8px; }
+.seat-tile__btn { width: 100%; }
+.h5-pager { padding: 16px 0; text-align: center; }
+.h5-pager .btn { width: 100%; }
+
+/* 手机：单列（显式断点，宽度 ≤ 767px） */
+@media (max-width: 767px) {
+  .h5-body { padding: 0 12px 32px; }
+  .seat-grid { grid-template-columns: 1fr; gap: 12px; }
+  .h5-tabs { flex-wrap: wrap; }
+  .seat-tile__btn { width: 100%; }
+  .h5-pager .btn { width: 100%; }
+}
+
+/* 平板：两列 */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .h5-body { padding: 0 24px 40px; }
+  .seat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .seat-tile__btn { width: auto; }
+  .h5-pager .btn { width: auto; min-width: 200px; }
+}
+
+/* 桌面：三列 */
+@media (min-width: 1024px) {
+  .h5-body { max-width: 1180px; margin: 0 auto; padding: 0 32px 48px; }
+  .seat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .seat-tile__btn { width: auto; }
+  .h5-pager .btn { width: auto; min-width: 240px; }
+}
