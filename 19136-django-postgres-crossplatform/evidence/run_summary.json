@@ -1,0 +1,46 @@
+{
+  "initial": {
+    "passed": 7,
+    "total": 32,
+    "failed_ids": [
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "A15",
+      "A16",
+      "A17",
+      "A18",
+      "B01",
+      "B02",
+      "B03",
+      "C06",
+      "D01",
+      "D02",
+      "D03",
+      "D04"
+    ],
+    "exit_code": 1
+  },
+  "solution_a": {
+    "passed": 32,
+    "total": 32,
+    "failed_ids": [],
+    "exit_code": 0
+  },
+  "solution_b": {
+    "passed": 32,
+    "total": 32,
+    "failed_ids": [],
+    "exit_code": 0
+  }
+}
