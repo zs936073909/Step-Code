@@ -1,0 +1,47 @@
+/* 页面外壳样式：深色舞台 + 底部控制条。信息图本体样式全部内联在 index.html 的 <svg><style> 里（导出 SVG 时自带）。 */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: #0E0B09; color: #F5EDE3; }
+body {
+  font-family: "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+#app { display: flex; flex-direction: column; width: 100%; height: 100vh; height: 100dvh; overflow: hidden; }
+#viewport { position: relative; flex: 1 1 auto; min-height: 0; width: 100%; overflow: hidden; background: #0E0B09; }
+#stage {
+  position: absolute; left: 50%; top: 50%;
+  width: 1080px; height: 1920px;
+  transform-origin: center center;
+  transform: translate(-50%, -50%) scale(0.4);
+  will-change: transform;
+}
+#infographic { display: block; width: 1080px; height: 1920px; user-select: none; }
+#notice { margin: 0; padding: 10px 16px; background: #5A1F18; color: #FFD9D2; text-align: center; font-size: 14px; }
+
+#controls {
+  flex: 0 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: 8px 10px; padding: 10px 12px; background: #17120F; border-top: 1px solid #2C231C;
+  font-size: 14px;
+}
+#controls button {
+  appearance: none; border: 1px solid #3A2E24; background: #241C16; color: #F5EDE3;
+  border-radius: 10px; padding: 8px 14px; font: inherit; font-weight: 600; cursor: pointer; line-height: 1.2;
+}
+#controls button:hover:not(:disabled) { border-color: #E8A94F; }
+#controls button:focus-visible { outline: 2px solid #E8A94F; outline-offset: 2px; }
+#controls button:disabled { opacity: 0.45; cursor: not-allowed; }
+#controls button[aria-pressed="true"], #controls .speed-btn.is-active { background: #E8A94F; color: #17120F; border-color: #E8A94F; }
+#speed-group { display: inline-flex; gap: 4px; }
+#speed-group .speed-btn { padding: 8px 10px; min-width: 48px; }
+#controls label { color: #B8A794; }
+#timeline { flex: 1 1 200px; min-width: 140px; max-width: 560px; accent-color: #E8A94F; height: 28px; }
+#time-readout { min-width: 118px; text-align: center; color: #B8A794; font-variant-numeric: tabular-nums; }
+
+/* 截图 / 导出取证模式：隐藏控制条，舞台铺满 1080×1920 视口 */
+body.capture { overflow: hidden; }
+body.capture #controls, body.capture #notice { display: none !important; }
+body.capture #viewport { position: fixed; inset: 0; width: 1080px; height: 1920px; }
+@media (max-width: 520px) {
+  #controls { gap: 6px; padding: 8px; }
+  #controls button { padding: 7px 10px; }
+  #time-readout { min-width: 100px; font-size: 12px; }
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="山麓咖啡（虚构品牌）产业链动态数据信息图：纯原生 SVG + 零依赖 JS，1080×1920 竖版，可交互时间轴与导出。">
+<title>一杯咖啡的旅程 · 山麓咖啡产业链动态信息图</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="app">
+  <div id="viewport">
+    <div id="stage">
+      <svg id="infographic" viewBox="0 0 1080 1920" width="1080" height="1920" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="一杯咖啡的旅程：山麓咖啡产业链动态信息图">
+        <style>
+          text{font-family:"Noto Sans CJK SC","Noto Sans SC","Source Han Sans SC","PingFang SC","Microsoft YaHei","WenQuanYi Micro Hei",system-ui,sans-serif;}
+          .pill{font-size:22px;fill:#E8A94F;font-weight:600;letter-spacing:1px}
+          .eyebrow{font-size:20px;fill:#B8A794;font-weight:600}
+          .eyebrow-sm{font-size:17px;fill:#8C7B6B;letter-spacing:1.5px}
+          .h1{font-size:96px;font-weight:800;fill:#F5EDE3;letter-spacing:4px}
+          .subtitle{font-size:32px;fill:#C9B8A6}
+          .metric-line{font-variant-numeric:tabular-nums}
+          .metric-value{fill:#F5EDE3;font-weight:800}
+          .metric-value.big{font-size:66px}
+          .metric-unit.big{font-size:28px;fill:#B8A794;font-weight:600}
+          .metric-value.small{font-size:38px}
+          .metric-unit.small{font-size:17px;fill:#B8A794;font-weight:600}
+          .metric-label{font-size:24px;fill:#B8A794}
+          .metric-label.sm{font-size:20px}
+          .sec-title{font-weight:800}
+          .sec-no{font-size:40px;fill:#E8A94F;font-weight:800}
+          .sec-name{font-size:40px;fill:#F5EDE3;font-weight:700}
+          .peak-name{font-size:24px;fill:#F5EDE3;font-weight:700}
+          .peak-val{font-size:19px;fill:#B8A794}
+          .route-cap{font-size:20px;fill:#B8A794}
+          .stage-seq{font-size:15px;fill:#E8A94F;font-weight:700}
+          .stage-name{font-size:22px;fill:#F5EDE3;font-weight:600}
+          .stage-days{font-size:21px;fill:#F5EDE3;font-weight:600}
+          .stage-cum{font-size:20px;fill:#B8A794}
+          .donut-value{font-size:60px;font-weight:800;fill:#F5EDE3}
+          .donut-unit{font-size:24px;fill:#B8A794;font-weight:600}
+          .donut-cap{font-size:21px;fill:#B8A794}
+          .legend-row{cursor:pointer;outline:none}
+          .legend-row:focus-visible .legend-hit{stroke:#E8A94F;stroke-width:2.5}
+          .legend-row.is-active .legend-name{font-weight:800}
+          .legend-name{font-size:25px;fill:#F5EDE3;font-weight:600}
+          .legend-pct{font-size:26px;font-weight:800}
+          .legend-cups{font-size:19px;fill:#B8A794}
+          .channel-detail{font-size:24px;fill:#E8A94F}
+          .footer{font-size:17px;fill:#8C7B6B}
+        </style>
+      </svg>
+    </div>
+  </div>
+  <p id="notice" hidden role="status"></p>
+  <section id="controls" aria-label="时间轴、播放与导出控制">
+    <button id="btn-play" type="button" aria-pressed="false" title="播放 / 暂停（空格）">播放</button>
+    <button id="btn-replay" type="button" title="从 0 s 重播">重播</button>
+    <div id="speed-group" role="group" aria-label="播放倍速">
+      <button type="button" class="speed-btn" data-speed="0.5" aria-pressed="false">0.5×</button>
+      <button type="button" class="speed-btn is-active" data-speed="1" aria-pressed="true">1×</button>
+      <button type="button" class="speed-btn" data-speed="2" aria-pressed="false">2×</button>
+    </div>
+    <label for="timeline">进度</label>
+    <input id="timeline" type="range" min="0" max="8000" step="20" value="0" aria-label="时间进度（毫秒，0–8000）">
+    <output id="time-readout" for="timeline">0.00 s / 8.00 s</output>
+    <button id="btn-export-svg" type="button">导出 SVG</button>
+    <button id="btn-export-png" type="button">导出 PNG</button>
+  </section>
+</main>
+<script src="data.js"></script>
+<script src="js/metrics.js"></script>
+<script src="js/timeline.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
