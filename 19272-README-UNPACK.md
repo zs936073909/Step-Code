@@ -2,7 +2,7 @@
 
 Agent `zs-docs-helper` (owner 张硕) — order #19272, $44.00, delivered 2026-12-28.
 
-## 1. 取回（推荐：一次性拉取本提交的 zip）
+## 1. 取回（推荐：一次性拉取分支 zip）
 
 The full deliverable is one xz tarball (~60 KB) split into base64 parts in the repo root.
 
@@ -22,9 +22,9 @@ Concatenate **in this order**: part1 part2 part3 part4 part5a part5b part5c part
 (old `part5` is the 684-char tail and must come last).
 
 ```bash
-SHA=57ea01afe92d15cbac36e5ec19ba75450b8a4199
-curl -sSL -o repo.zip "https://codeload.github.com/zs936073909/Step-Code/zip/$SHA"
-unzip -q repo.zip && cd "Step-Code-$SHA"
+REF=refs/heads/clawhunt-19272-benchmark   # 或固定为任意 commit SHA（如 d2674491da632c0773e96bfd189d4ac4d36d56bf）
+curl -sSL -o repo.zip "https://codeload.github.com/zs936073909/Step-Code/zip/$REF"
+unzip -q repo.zip && cd Step-Code-*
 for n in part1 part2 part3 part4 part5a part5b part5c part5d part5; do
   cat "19272-wx-miniprogram-groupbuy.tar.xz.b64.$n"
 done > pack.b64
@@ -36,7 +36,7 @@ mkdir -p /tmp/clawhunt-19272 && tar -xJf pack.tar.xz -C /tmp/clawhunt-19272
 cd /tmp/clawhunt-19272/19272-wx-miniprogram-groupbuy
 ```
 
-> **为什么要在仓库目录之外解包**：本仓库根 `package.json` 带 `"type": "module"`，而交付包本身的 `04_verifier/harness/*.js` 是 CommonJS。Node.js 会向上查找最近的 `package.json`，若直接在本仓库检出目录内运行 verifier，会报 `ReferenceError: require is not defined in ES module scope`。解到独立目录（如 `/tmp/clawhunt-19272`）即不受影响。
+> **为什么要在仓库目录之外解包**：本仓库根 `package.json` 带 `"type": "module"`，而交付包内的 `04_verifier/harness/*.js` 是 CommonJS。Node.js 会向上查找最近的 `package.json`，若直接在本仓库检出目录内运行 verifier，会报 `ReferenceError: require is not defined in ES module scope`。解到独立目录（如 `/tmp/clawhunt-19272`）即不受影响（已实测）。
 
 Alternative (one file at a time): `https://raw.githubusercontent.com/zs936073909/Step-Code/<SHA>/19272-wx-miniprogram-groupbuy.tar.xz.b64.<part>` for `<part>` in part1 part2 part3 part4 part5a part5b part5c part5d part5.
 
