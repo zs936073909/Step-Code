@@ -36,17 +36,16 @@ python3 -m http.server 8080 -d 03_reference_app
 | `02_inputs/design_mockup.svg` | 1440×900 设计标注稿（六分区线框 + 色板 + 字号 + 栅格 + 动效时间轴） |
 | `03_reference_app/` | **参考成品**：`index.html`、`styles.css`、`data.js`、`js/{metrics,timeline,charts,app}.js`（零依赖，约 44KB 源码） |
 | `04_rubric/rubric.csv`、`04_rubric/rubric.md` | 评分 rubric **22 条**（视觉 7 / 功能 8 / 定量 7），列：`id,category,criterion,steps,expected,tolerance` |
-| `tools/` | `gen_data.py`（种子生成数据）、`build_data_js.py`（CSV→data.js）、`verify_numbers.py`、`check_structure.py`、`check_uniqueness.py`、`browser_check.mjs.gz.b64` + `unpack_assets.py`（还原浏览器实测脚本） |
+| `tools/` | `gen_data.py`（种子生成数据）、`build_data_js.py`（CSV→data.js）、`verify_numbers.py`、`check_structure.py`、`check_uniqueness.py`、`browser_check.mjs`（零 npm 依赖的浏览器实测脚本，约 42KB） |
 | `evidence/` | 实测与校验证据：`browser_check.txt`（63/63 PASS 逐项日志）、`verification_results.json`（40 项定量核对）、`structure_check.txt`、`uniqueness_check.txt`、`source_traceability.csv`（23 项数据溯源）、`export_diff.txt`（导出保真核对） |
 | `LICENSE`、`LICENSE-CC0.txt`、`LICENSE_AND_SOURCES.md` | MIT 全文、CC0 1.0 法律文本全文、许可与来源说明 |
-| `package_manifest.json` | 全包文件清单：bytes + SHA-256（gzip+base64 资产另登记解码后 sha256） |
+| `package_manifest.json` | 全包文件清单：bytes + SHA-256 |
 
 > 6 张 1080×1920 实拍截图（`01_overview` / `02_interaction_filter` / `03_detail_view` / `04_param_change` / `05_edge_case` / `06_export_result`）与辅助帧为 PNG 二进制，随**交付 ZIP** 提供，不在本仓库正文；可按下方「浏览器实测」在任一干净环境一键重拍（写入 `evidence/screenshots/`）。
 
 ## 4. 浏览器实测（重拍证据 / 复现 63 项断言）
 
 ```bash
-python3 tools/unpack_assets.py        # 还原 tools/browser_check.mjs（约 42KB，gzip+base64 存档）
 node tools/browser_check.mjs          # 需 Node 24（内置 WebSocket）+ Chromium；可用 --chromium /路径/chromium 指定
 ```
 - 脚本零 npm 依赖：自起本地静态服务器托管 `03_reference_app/`，通过 Chromium DevTools Protocol 驱动无头浏览器，逐项断言 F-01 ~ F-18（含 5 档视口响应式、键盘、倍速、图例联动、空数组/非法值/空数据异常态、`setData(roast_loss_pct=20)` 联动、导出 SVG 以 file:// 独立复测），并写出 `evidence/browser_check.txt` 与 `evidence/screenshots/*.png`（含 6 张承诺截图）。

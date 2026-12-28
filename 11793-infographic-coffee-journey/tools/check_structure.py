@@ -38,7 +38,7 @@ REQUIRED_FILES = [
     '03_reference_app/js/metrics.js', '03_reference_app/js/timeline.js', '03_reference_app/js/charts.js', '03_reference_app/js/app.js',
     '04_rubric/rubric.csv', '04_rubric/rubric.md',
     'tools/gen_data.py', 'tools/build_data_js.py', 'tools/verify_numbers.py', 'tools/check_structure.py', 'tools/check_uniqueness.py',
-    'tools/unpack_assets.py', 'tools/browser_check.mjs.gz.b64',
+    'tools/unpack_assets.py',
     'evidence/browser_check.txt', 'evidence/verification_results.json',
     'evidence/uniqueness_check.txt', 'evidence/source_traceability.csv', 'evidence/export_diff.txt',
 ]

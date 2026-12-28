@@ -1,7 +1,7 @@
 == 11793-infographic-coffee-journey structure check ==
 python=3.11.2 root=<package-root>
-[1/5] 目录与关键文件完整（6 目录 + 34 文件）: OK
-[2/5] package_manifest.json SHA-256 校验（34 个文件，排除 ['evidence/exported_frame_t4000.png', 'evidence/structure_check.txt', 'package_manifest.json', 'tools/browser_check.mjs']）: OK
+[1/5] 目录与关键文件完整（6 目录 + 33 文件）: OK
+[2/5] package_manifest.json SHA-256 校验（33 个文件，排除 ['evidence/exported_frame_t4000.png', 'evidence/structure_check.txt', 'package_manifest.json', 'tools/browser_check.mjs']）: OK
 [3/5] 零外链与本地引用完整性（7 个 src/href）: OK
 [4/5] rubric.csv 结构（表头 6 列 / 22 行 / 视觉 7·功能 8·定量 7 / id 唯一 / 字段非空）: OK | rows=22 counts={'视觉': 7, '功能': 8, '定量': 7} header=id,category,criterion,steps,expected,tolerance
 [5/5] 需求追溯闭环（F-01~F-18 均出现在需求书与追溯表；rubric 22 条全部被追溯表引用）: OK
