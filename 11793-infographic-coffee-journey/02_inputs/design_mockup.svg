@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="'Noto Sans CJK SC','Noto Sans SC','Microsoft YaHei',sans-serif">
+  <title>山麓咖啡 · 一杯咖啡的旅程 — 设计标注稿（1440×900）</title>
+  <desc>竖版 1080×1920 信息图的六分区线框与设计规范：色板、字号、栅格、动效时间轴。合成虚构数据，CC0 1.0。</desc>
+  <rect width="1440" height="900" fill="#14100D"/>
+  <rect x="32" y="32" width="1376" height="836" rx="20" fill="#1E1814" stroke="#3A2F26" stroke-width="1.5"/>
+
+  <!-- 标题区 -->
+  <text x="64" y="84" font-size="30" font-weight="700" fill="#F5EDE3">山麓咖啡 ·「一杯咖啡的旅程」信息图 — 设计标注稿</text>
+  <text x="64" y="116" font-size="16" fill="#B8A794">成品画布 1080×1920（竖版 9:16）· 纯原生 SVG + CSS + ES6 · 设计稿用于标注分区、色板、字号与动效时间轴，最终视觉以 03_reference_app 运行结果为准</text>
+  <line x1="64" y1="134" x2="1376" y2="134" stroke="#3A2F26"/>
+
+  <!-- 手机线框 1080×1920 等比缩至 396×704 -->
+  <g transform="translate(96,158)">
+    <rect x="-10" y="-10" width="416" height="724" rx="28" fill="#0E0B09" stroke="#E8A94F" stroke-width="2"/>
+    <g transform="scale(0.36667)">
+      <!-- hero -->
+      <rect x="0" y="0" width="1080" height="260" fill="#1A1411"/>
+      <text x="64" y="96" font-size="96" font-weight="700" fill="#F5EDE3">一杯咖啡的旅程</text>
+      <text x="64" y="160" font-size="32" fill="#B8A794">从云南产区到城市门店 · 山麓咖啡</text>
+      <text x="64" y="214" font-size="20" fill="#E8A94F" letter-spacing="4">FROM YUNNAN ORIGIN TO CITY CAFE</text>
+      <!-- metrics -->
+      <rect x="0" y="260" width="1080" height="360" fill="#14100D"/>
+      <g fill="#1E1814" stroke="#3A2F26">
+        <rect x="64" y="312" width="464" height="138" rx="22"/><rect x="580" y="312" width="464" height="138" rx="22"/>
+        <rect x="64" y="440" width="464" height="138" rx="22"/><rect x="580" y="440" width="464" height="138" rx="22"/>
+        <rect x="64" y="618" width="952" height="116" rx="22"/>
+      </g>
+      <g font-size="17" fill="#B8A794"><text x="98" y="344">M01 种植面积</text><text x="614" y="344">M02 年产量</text><text x="98" y="472">M04 周期</text><text x="614" y="472">M05 烘焙损耗率</text><text x="98" y="650">M03 亩均产量</text></g>
+      <g font-size="52" font-weight="700" fill="#F5EDE3"><text x="98" y="410">12.5</text><text x="614" y="410">1.8</text><text x="98" y="538">45</text><text x="614" y="538">16</text><text x="98" y="700">144.0</text></g>
+      <g font-size="17" fill="#E8A94F"><text x="340" y="700">kg/亩</text></g>
+      <!-- origin -->
+      <rect x="0" y="800" width="1080" height="380" fill="#1A1411"/>
+      <text x="64" y="850" font-size="26" font-weight="700" fill="#F5EDE3">01 · 产区分布（R01–R05）</text>
+      <g fill="#1E1814" stroke="#3A2F26"><rect x="64" y="880" width="180" height="240" rx="16"/><rect x="262" y="880" width="180" height="240" rx="16"/><rect x="460" y="880" width="180" height="240" rx="16"/><rect x="658" y="880" width="180" height="240" rx="16"/><rect x="856" y="880" width="160" height="240" rx="16"/></g>
+      <g font-size="19" fill="#B8A794"><text x="84" y="920">普洱·思茅</text><text x="282" y="920">保山·潞江坝</text><text x="480" y="920">临沧·双江</text><text x="678" y="920">德宏·芒市</text><text x="876" y="920">西双版纳·勐海</text></g>
+      <!-- chain -->
+      <rect x="0" y="1160" width="1080" height="360" fill="#14100D"/>
+      <text x="64" y="1210" font-size="26" font-weight="700" fill="#F5EDE3">02 · 加工链路（5 段 · 45 天）</text>
+      <g font-size="20" fill="#F5EDE3"><text x="64" y="1310">采摘 2天</text><text x="275" y="1310">初加工 16天</text><text x="490" y="1310">仓储静置 14天</text><text x="700" y="1310">干线运输 9天</text><text x="905" y="1310">烘焙 4天</text></g>
+      <line x1="64" y1="1360" x2="1016" y2="1360" stroke="#E8A94F" stroke-width="4" stroke-dasharray="10 8"/>
+      <!-- channels -->
+      <rect x="0" y="1660" width="1080" height="480" fill="#1A1411"/>
+      <text x="64" y="1710" font-size="26" font-weight="700" fill="#F5EDE3">03 · 渠道与消费（C1–C5）</text>
+      <circle cx="290" cy="1850" r="150" fill="none" stroke="#3A2F26" stroke-width="50"/>
+      <circle cx="290" cy="1850" r="150" fill="none" stroke="#E8A94F" stroke-width="50" stroke-dasharray="301 942" transform="rotate(-90 290 1850)"/>
+      <circle cx="290" cy="1850" r="150" fill="none" stroke="#79C99E" stroke-width="50" stroke-dasharray="264 942" stroke-dashoffset="-301" transform="rotate(-90 290 1850)"/>
+      <g font-size="19" fill="#F5EDE3"><text x="560" y="1790">C1 到店自提 32%</text><text x="560" y="1830">C2 外卖配送 28%</text><text x="560" y="1870">C3 办公团购 18%</text><text x="560" y="1910">C4 商超货架 14% · C5 酒店餐饮 8%</text></g>
+      <!-- footer -->
+      <text x="64" y="2110" font-size="18" fill="#8C7B6B">数据为虚构合成（seed 20261227）· 山麓咖啡 © CC0 1.0</text>
+    </g>
+    <text x="198" y="746" font-size="14" fill="#B8A794" text-anchor="middle">1080×1920 画布（等比 0.3667）× 六分区：hero → metrics → origin → chain → channels → footer</text>
+  </g>
+
+  <!-- 右侧：设计规范 -->
+  <g transform="translate(600,160)">
+    <text x="0" y="20" font-size="22" font-weight="700" fill="#F5EDE3">① 色板（夜间咖啡）</text>
+    <g font-size="13" fill="#14100D" font-weight="700" text-anchor="middle">
+      <rect x="0" y="36" width="120" height="52" rx="10" fill="#1A1411" stroke="#3A2F26"/><text x="60" y="67" fill="#F5EDE3">#1A1411</text>
+      <rect x="136" y="36" width="120" height="52" rx="10" fill="#14100D" stroke="#3A2F26"/><text x="196" y="67" fill="#F5EDE3">#14100D</text>
+      <rect x="272" y="36" width="120" height="52" rx="10" fill="#1E1814" stroke="#3A2F26"/><text x="332" y="67" fill="#F5EDE3">#1E1814</text>
+      <rect x="408" y="36" width="120" height="52" rx="10" fill="#F5EDE3"/><text x="468" y="67">#F5EDE3</text>
+      <rect x="544" y="36" width="120" height="52" rx="10" fill="#B8A794"/><text x="604" y="67">#B8A794</text>
+      <rect x="680" y="36" width="120" height="52" rx="10" fill="#8C7B6B"/><text x="740" y="67" fill="#F5EDE3">#8C7B6B</text>
+    </g>
+    <g font-size="13" fill="#14100D" font-weight="700" text-anchor="middle">
+      <rect x="0" y="100" width="120" height="52" rx="10" fill="#E8A94F"/><text x="60" y="131">#E8A94F</text>
+      <rect x="136" y="100" width="120" height="52" rx="10" fill="#79C99E"/><text x="196" y="131">#79C99E</text>
+      <rect x="272" y="100" width="120" height="52" rx="10" fill="#E2725B"/><text x="332" y="131">#E2725B</text>
+      <rect x="408" y="100" width="120" height="52" rx="10" fill="#6FB3D9"/><text x="468" y="131">#6FB3D9</text>
+      <rect x="544" y="100" width="120" height="52" rx="10" fill="#C9A7EB"/><text x="604" y="131">#C9A7EB</text>
+      <rect x="680" y="100" width="120" height="52" rx="10" fill="#C9B8A6"/><text x="740" y="131">#C9B8A6</text>
+    </g>
+    <text x="0" y="186" font-size="13" fill="#B8A794">强调金 #E8A94F 用于 C1 扇区、路径生长与关键描边；渠道五色 C1–C5 = #E8A94F / #79C99E / #E2725B / #6FB3D9 / #C9A7EB；主文字/卡片对比度 15.14:1，次文字 ≥7.5:1。</text>
+
+    <text x="0" y="238" font-size="22" font-weight="700" fill="#F5EDE3">② 字号与字体</text>
+    <text x="0" y="284" font-size="40" font-weight="700" fill="#F5EDE3">h1 · 96px Bold</text>
+    <text x="0" y="330" font-size="24" fill="#B8A794">副标题 · 32px Regular</text>
+    <text x="0" y="366" font-size="17" fill="#8C7B6B">eyebrow 20px · eyebrow-sm 17px · 标签 22px</text>
+    <text x="0" y="396" font-size="13" fill="#B8A794">字体栈：'Noto Sans CJK SC','Noto Sans SC','Microsoft YaHei',sans-serif；衬线标题可用 'Noto Serif CJK SC'。</text>
+
+    <text x="0" y="448" font-size="22" font-weight="700" fill="#F5EDE3">③ 栅格与形状</text>
+    <text x="0" y="480" font-size="15" fill="#B8A794">画布 1080×1920 · 左右安全边距 64px · 大卡 464×138 rx22（2×2）· 条带 952×116 rx22 · 圆环 cx290 cy1672 ro182 ri132 · 图例点击热区 504×60 rx14 · 色块 18×18 rx5 · 条 250×10（按占比等比）</text>
+
+    <text x="0" y="540" font-size="22" font-weight="700" fill="#F5EDE3">④ 动效时间轴（总长 8000ms）</text>
+    <text x="0" y="572" font-size="15" fill="#B8A794">路径生长：山脉 600→3000ms、路线 1200→3600ms；数字滚动：M0n 起播 800+n×200ms，时长 1600ms，easeOutCubic；加工链揭示 2000→2600ms；环形扫角：起始 3400+n×180ms，时长 800ms（share×3.6°）；图例条生长同步环形。</text>
+
+    <text x="0" y="632" font-size="22" font-weight="700" fill="#F5EDE3">⑤ 交互入口</text>
+    <text x="0" y="664" font-size="15" fill="#B8A794">控制条：播放/暂停 · 重播 · 0.5×/1×/2× · 进度条(0–8000ms) · 导出 SVG · 导出 PNG；键盘：空格 播放/暂停，←/→ ±100ms，Home 0，End 8000，Esc 清除高亮；图例 hover/点击/聚焦联动，底部 #channel-detail 明细条。</text>
+  </g>
+</svg>
