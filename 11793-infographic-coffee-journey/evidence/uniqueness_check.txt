@@ -1,0 +1,7 @@
+== 11793-infographic-coffee-journey uniqueness check ==
+[1/5] manifest 订单号/题型字段与本单标题一致（order_id=11793；B1 Visual Coding；信息图；#02782）: OK | [客户代发] B1 Visual Coding SVG 与动画·信息图·中等·#02782（平台托管 $81）
+[2/5] README 首行 / 需求书标题与 manifest.title 一致且含主题关键词: OK | # 山麓咖啡产业链动态数据信息图《一杯咖啡的旅程》— B1 Visual Coding · 信息图 · 中等 · 订单 #11793（#02782）参考题包
+[3/5] 需求书领域关键词覆盖 7/7（信息图,SVG,时间轴,咖啡,山麓咖啡,产区,渠道）: OK | 缺 []
+[4/5] rubric 20+ 条判据贴合咖啡信息图领域（命中 9/10 个领域词：咖啡,产区,烘焙,杯量,渠道,信息图,环形图,图例,亩）: OK
+[5/5] 品牌主题原创且无占位词（7/8 个核心文件含「山麓咖啡/一杯咖啡的旅程」；占位词命中 0）: OK
+UNIQUENESS OK: 5/5 CHECKS PASSED

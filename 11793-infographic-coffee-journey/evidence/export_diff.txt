@@ -1,0 +1,27 @@
+== 导出保真核对（PIL ImageChops.difference）==
+python Pillow 13.0.0
+06_export_result.png (1080, 1920) mode RGB sha256 d619839266fdf258
+frame_t4000_mid.png (1080, 1920) mode RGB sha256 04714fa80fb4dd74
+A) 导出PNG截图(06) vs 同一帧实时渲染截图(frame_t4000_mid): {'size': (1080, 1920), 'mean': [0.035, 0.033, 0.031], 'max': [220, 216, 210], 'over24': 799, 'n': 2073600}
+   结论: 每通道平均绝对差 <= 0.04/255，差异>24 的像素 799/2073600（0.039%），属 canvas 重采样与抗锯齿的逐像素微差；视觉一致。
+B) exportPNG() 直接落盘的 exported_frame_t4000.png vs frame_t4000_mid.png: {'size': (1080, 1920), 'mean': [0.106, 0.106, 0.098], 'max': [220, 216, 210], 'over24': 1161, 'n': 2073600}
+   exported_frame_t4000.png sha256 b81a4123b4e09142f8ede38710dd3ca8e72082b70937037d11c97d47bd9808b4
+
+== 6 张承诺截图（evidence/screenshots/）==
+01_overview.png  1080x1920  RGB  559650B  平均亮度 36.0  sha256 979d8ea471a48255
+02_interaction_filter.png  1080x1920  RGB  561723B  平均亮度 34.4  sha256 172e675ac048751a
+03_detail_view.png  600x420  RGB  69745B  平均亮度 27.8  sha256 d85fc3aa4648af39
+04_param_change.png  1080x1920  RGB  562554B  平均亮度 36.1  sha256 d268d0c0fd8bb2e5
+05_edge_case.png  1080x1920  RGB  31042B  平均亮度 18.2  sha256 4d7a14649feaccdd
+06_export_result.png  1080x1920  RGB  559753B  平均亮度 34.0  sha256 d619839266fdf258
+
+== 辅助帧（evidence/screenshots/）==
+frame_t0_initial.png  1080x1920  502792B
+frame_t1500_paths_growing.png  1080x1920  512265B
+frame_t4000_mid.png  1080x1920  559601B
+frame_t8000_final.png  1080x1920  559650B
+frame_t8000_channel_C2_active.png  1080x1920  561723B
+ui_desktop_1440x900.png  1440x900  200962B
+ui_mobile_375x812.png  750x1624  382232B
+
+说明: 上述 PNG 为二进制文件，随交付 ZIP 提供（clawhunt_11793_delivery_pack.zip），可由 `node tools/browser_check.mjs` 在干净环境一键重拍复现；仓库内以文本证据（browser_check.txt / verification_results.json / export_diff.txt）为主。

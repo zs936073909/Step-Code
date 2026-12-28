@@ -1,0 +1,24 @@
+item_id,item,value,unit,source_file,source_fields,formula_or_basis,shown_at,rubric_id
+M01,种植面积,12.5,万亩,02_inputs/data/regions.csv,area_mu (R01–R05),Σarea_mu/1e4 = 125000/1e4,hero-metrics 卡 1,QUA-01
+M02,年产量,1.8,万吨,02_inputs/data/regions.csv,yield_ton (R01–R05),Σyield_ton/1e4 = 18000/1e4；与 monthly_output 合计互校,hero-metrics 卡 2,QUA-01
+V-MONTH,月度产量合计,18000.0,吨,02_inputs/data/monthly_output.csv,yield_ton（15 行）,Σ = 18000.0 = Σregions.yield_ton,内部校验（metrics.monthly_consistent）,QUA-01
+M03,亩均产量,144.0,kg/亩,02_inputs/data/regions.csv,"area_mu, yield_ton",18000×1000/125000,指标条带,QUA-01
+M04,生长至烘焙周期,45,天,02_inputs/data/stages.csv,days（seq 1–5）,"2+16+14+9+4；累计端点 [2,18,32,41,45]",hero-metrics 卡 3,QUA-02
+STG,加工链路 5 段,2/16/14/9/4,天,02_inputs/data/stages.csv,"stage, days, operation",按 seq 升序,origin 后 chain 泳道,VIS-06
+M05,烘焙损耗率,16,%,02_inputs/data/params.json,roast_loss_pct,参数直取,hero-metrics 卡 4,QUA-03
+DER-ROAST,熟豆年产量,15120,吨,02_inputs/data/regions.csv + params.json,"yield_ton, roast_loss_pct",18000×(1−16/100),派生（环心/明细）,QUA-03
+M06,年杯量,8.4,亿杯,派生,"roasted_yield_ton, dose_g","15120×1000 kg ÷ 0.018 kg = 840,000,000 杯",指标条带（环心同步）,QUA-04
+M07,日均杯量,230.1,万杯/日,派生,"annual_cups, days_per_year","840,000,000 ÷ 365 = 2,301,369.863 杯/日 → 230.1 万",指标条带,QUA-04
+PRICE,渠道加权均价,20.88,元/杯,02_inputs/data/channels.csv,"share_pct, avg_price_yuan",(32×18+28×24+18×20+14×16+8×32)/100,M09,QUA-05
+M08,终端零售额,175.4,亿元,派生,"annual_cups, weighted_avg_price","840,000,000 × 20.88 = 17,539,200,000 元",指标条带,QUA-06
+CH-C1,C1 到店自提 年杯量,26880,万杯,02_inputs/data/channels.csv,"share_pct=32, avg_price_yuan=18",8.4e8×32/100/1e4,图例行 C1,QUA-07
+CH-C2,C2 外卖配送 年杯量,23520,万杯,02_inputs/data/channels.csv,"share_pct=28, avg_price_yuan=24",8.4e8×28/100/1e4,图例行 C2,QUA-07
+CH-C3,C3 办公团购 年杯量,15120,万杯,02_inputs/data/channels.csv,"share_pct=18, avg_price_yuan=20",8.4e8×18/100/1e4,图例行 C3,QUA-07
+CH-C4,C4 商超货架 年杯量,11760,万杯,02_inputs/data/channels.csv,"share_pct=14, avg_price_yuan=16",8.4e8×14/100/1e4,图例行 C4,QUA-07
+CH-C5,C5 酒店餐饮 年杯量,6720,万杯,02_inputs/data/channels.csv,"share_pct=8, avg_price_yuan=32",8.4e8×8/100/1e4,图例行 C5,QUA-07
+RG-R01,普洱·思茅,32000 亩 / 4600 吨 / 1350 m,—,02_inputs/data/regions.csv,"area_mu, yield_ton, altitude_m, harvest_start/end",直取,产区卡 R01,VIS-05
+RG-R02,保山·潞江坝,28000 亩 / 4100 吨 / 1100 m,—,02_inputs/data/regions.csv,同上,直取,产区卡 R02,VIS-05
+RG-R03,临沧·双江,25000 亩 / 3600 吨 / 1500 m,—,02_inputs/data/regions.csv,同上,直取,产区卡 R03,VIS-05
+RG-R04,德宏·芒市,22000 亩 / 3100 吨 / 1250 m,—,02_inputs/data/regions.csv,同上,直取,产区卡 R04,VIS-05
+RG-R05,西双版纳·勐海,18000 亩 / 2600 吨 / 1650 m,—,02_inputs/data/regions.csv,同上,直取,产区卡 R05,VIS-05
+PARAM,全局参数,seed 20261227 / dose 18 g / 365 天,—,02_inputs/data/params.json,"seed, brand, theme, dose_g, days_per_year",直取,页眉/页脚/计算,QUA-03
