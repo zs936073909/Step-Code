@@ -1,0 +1,47 @@
+[
+  {
+    "level": "R1",
+    "name": "保守型",
+    "equity_pct": 10,
+    "bond_pct": 60,
+    "cash_pct": 25,
+    "commodity_pct": 5,
+    "gross_return_pct": 3.2
+  },
+  {
+    "level": "R2",
+    "name": "稳健型",
+    "equity_pct": 25,
+    "bond_pct": 50,
+    "cash_pct": 15,
+    "commodity_pct": 10,
+    "gross_return_pct": 4.6
+  },
+  {
+    "level": "R3",
+    "name": "平衡型",
+    "equity_pct": 45,
+    "bond_pct": 35,
+    "cash_pct": 10,
+    "commodity_pct": 10,
+    "gross_return_pct": 6.0
+  },
+  {
+    "level": "R4",
+    "name": "成长型",
+    "equity_pct": 65,
+    "bond_pct": 20,
+    "cash_pct": 5,
+    "commodity_pct": 10,
+    "gross_return_pct": 7.4
+  },
+  {
+    "level": "R5",
+    "name": "进取型",
+    "equity_pct": 80,
+    "bond_pct": 10,
+    "cash_pct": 5,
+    "commodity_pct": 5,
+    "gross_return_pct": 8.8
+  }
+]

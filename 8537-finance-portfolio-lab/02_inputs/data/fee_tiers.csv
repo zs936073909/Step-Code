@@ -1,0 +1,3 @@
+tier_code,tier_name,annual_mgmt_fee_pct,description
+LOW,低费率指数组合,0.2,被动指数工具组合管理费假设 0.2%/年
+STD,主动管理组合,1.5,主动管理组合管理费假设 1.5%/年

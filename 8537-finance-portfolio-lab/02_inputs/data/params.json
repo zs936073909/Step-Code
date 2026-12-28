@@ -1,0 +1,58 @@
+{
+  "brand": "恒远财富实验室",
+  "currency": "CNY",
+  "principal_default": 100000,
+  "principal_min": 1000,
+  "principal_max": 10000000,
+  "years_default": 10,
+  "years_min": 1,
+  "years_max": 20,
+  "monthly_contrib_default": 2000,
+  "monthly_contrib_max": 50000,
+  "inflation_default_pct": 2.0,
+  "inflation_min_pct": 0.0,
+  "inflation_max_pct": 5.0,
+  "fee_low_pct": 0.2,
+  "fee_high_pct": 1.5,
+  "fee_default_pct": 1.5,
+  "risk_bands": [
+    {
+      "level": "R1",
+      "name": "保守型",
+      "min_score": 8,
+      "max_score": 12
+    },
+    {
+      "level": "R2",
+      "name": "稳健型",
+      "min_score": 13,
+      "max_score": 17
+    },
+    {
+      "level": "R3",
+      "name": "平衡型",
+      "min_score": 18,
+      "max_score": 22
+    },
+    {
+      "level": "R4",
+      "name": "成长型",
+      "min_score": 23,
+      "max_score": 27
+    },
+    {
+      "level": "R5",
+      "name": "进取型",
+      "min_score": 28,
+      "max_score": 32
+    }
+  ],
+  "fee_erode_years": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "quiz_min_score": 8,
+  "quiz_max_score": 32
+}
