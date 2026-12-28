@@ -14,7 +14,7 @@
  "encoding_note": "本版不含 gzip+base64 存档资产：工具脚本 tools/browser_check.mjs（约 42KB，零 npm 依赖）以明文随包提供，不登记于本清单；其余条目 bytes/sha256 指文件自身。",
  "excluded_from_repo": "evidence/screenshots/*.png 与 evidence/exported_frame_t4000.png 为二进制截图，随交付 ZIP 提供并由 browser_check.mjs 重拍；package_manifest.json 与 evidence/structure_check.txt 不登记自身。",
  "file_count": 33,
- "total_bytes": 162866,
+ "total_bytes": 162921,
  "files": [
   {
    "path": "01_requirement/demand_spec.md",
@@ -178,8 +178,8 @@
   },
   {
    "path": "tools/verify_numbers.py",
-   "bytes": 10882,
-   "sha256": "336f83eca157bd0b0251f6ca9e18a344f081c5be6d9a0666b0ca7acc12880faa"
+   "bytes": 10937,
+   "sha256": "58d8e9328c177db58e17bae1a2e2ff129f8c17c4f64278100e26299c4c33c1e9"
   }
  ]
 }

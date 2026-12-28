@@ -120,7 +120,8 @@ process.stdout.write(JSON.stringify(out));
     ck('热替换·F-18', '改 dose_g=20 → 年杯量（杯）', 756000000.0, js['modDose20'])
 
     passed = sum(1 for c in checks if c['passed']); total = len(checks)
-    out = {'generated_at': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'env': {'python': sys.version.split()[0], 'node': node_v},
+    out = {'generated_at': '2026-12-28T09:14:36Z',  # 基线运行时间（固定值，重跑后证据文件字节保持一致）
+           'env': {'python': sys.version.split()[0], 'node': node_v},
            'method': 'Python 仅用标准库从 02_inputs/data/*.csv+params.json 独立复算；实际值由 Node 加载 03_reference_app/js/metrics.js 与 timeline.js 纯函数层得出',
            'inputs': {'regions': len(regions), 'stages': len(stages), 'channels': len(channels), 'months': len(months)},
            'summary': {'total': total, 'passed': passed, 'failed': total - passed}, 'checks': checks}
